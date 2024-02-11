@@ -1,10 +1,13 @@
+package classes;
+
 import javax.sound.sampled.*;
-import java.awt.event.KeyEvent;
-import java.awt.event.KeyListener;
+import java.io.BufferedWriter;
+import java.io.FileWriter;
 import java.io.IOException;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.util.*;
+
 
 public class Test {
 
@@ -218,7 +221,7 @@ public class Test {
         }
     }
 
-    public void printResults() {
+    public void writeResults() throws IOException {
         System.out.println("MENO: " + user.getUsername());
         System.out.println("VEK: " + user.getAge());
         System.out.println("\nVYSLEDKY:");
@@ -228,7 +231,32 @@ public class Test {
                 System.out.println("\n  Klik: " + click);
             }
         }
+
+
+        FileWriter fileWriter = new FileWriter("src/vysledky.txt", true);
+
+        // Create a BufferedWriter object to write efficiently
+        BufferedWriter bufferedWriter = new BufferedWriter(fileWriter);
+
+        // Write text into the file
+        bufferedWriter.write("_______________________________________");
+
+
+        bufferedWriter.write("\nMENO: " + user.getUsername());
+        bufferedWriter.write("\nVEK: " + user.getAge());
+        bufferedWriter.write("\nVYSLEDKY:");
+        for (ResultEntry entry : user.getResults()) {
+            bufferedWriter.write("\nZvuk: " + entry.getSoundName() + "(" + entry.getSoundPath() + "), Dlzka: " + entry.getDuration() + ", Cas zaciatku prehratia: " + entry.getTimeStarted() + ", Hlasitost: " + entry.getVolume());
+            for (String click : entry.getClicks()) {
+                bufferedWriter.write("\n  Klik: " + click);
+            }
+        }
+
+        bufferedWriter.write("\n_______________________________________");
+        // Close the BufferedWriter to flush and release resources
+        bufferedWriter.close();
     }
+
 
     public void setSystemVolume(float volume)
     {
