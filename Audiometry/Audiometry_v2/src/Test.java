@@ -17,7 +17,7 @@ public class Test {
     private int upperBound;
     private int lowerBound;
     private DateTimeFormatter timeFormatter = DateTimeFormatter.ofPattern("HH:mm:ss");
-    private List<ResultEntry> results = new ArrayList<>();
+    private User user;
     int currentVolumeIndex = 0;
     private float[] volumeLevels;
 
@@ -59,7 +59,7 @@ public class Test {
 
         clip.close();
         currentlyPlayingSound = soundList.get(currentlyPlayingSoundIndex);
-        System.out.println(currentlyPlayingSound.getName());
+        //System.out.println(currentlyPlayingSound.getName());
 
         AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(currentlyPlayingSound.getFile());
         AudioFormat format = audioInputStream.getFormat();
@@ -69,7 +69,7 @@ public class Test {
         int frameLength = clip.getFrameLength();
         float durationInSeconds = (frameLength+ 0.0f) / format.getFrameRate();
 
-        results.add(new ResultEntry(currentlyPlayingSound, durationInSeconds, currentTime.format(timeFormatter), volumeLevels[currentVolumeIndex] ));
+        user.getResults().add(new ResultEntry(currentlyPlayingSound.getName(), currentlyPlayingSound.getPath(), durationInSeconds, currentTime.format(timeFormatter), volumeLevels[currentVolumeIndex] ));
         clip.start();
 
 
@@ -101,8 +101,6 @@ public class Test {
 
     public void playAll() throws UnsupportedAudioFileException, LineUnavailableException, IOException, InterruptedException {
 
-
-
         int currentRound = 1;
         currentVolumeIndex = 0;
 
@@ -110,13 +108,14 @@ public class Test {
             initiateSoundList();
             if(soundList.size() == 0) break;
 
-            System.out.println("ROUND " + currentRound);
+            //System.out.println("ROUND " + currentRound);
             currentlyPlayingSoundIndex = 0;
             setSystemVolume(volumeLevels[currentVolumeIndex]);
             if (!playSound()) return;
             while(currentlyPlayingSoundIndex < soundList.size()){
 
                 currentlyPlayingSoundIndex += 1;
+                setSystemVolume(volumeLevels[currentVolumeIndex]);
                 if (!playSound()) {
                     break;
                 }
@@ -126,13 +125,30 @@ public class Test {
             currentRound += 1;
             currentVolumeIndex += 1;
         }
-
-
         testFinished = true;
-
+        System.out.println("Testovanie bolo ukonecene. Stlacte ENTER.");
     }
 
     public void test() {
+
+        user = new User();
+
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Zadajte svoje meno: ");
+        String name = scanner.nextLine();
+        user.setUsername(name);
+
+        System.out.print("Zadajte svoj vek: ");
+        int age = scanner.nextInt();
+        user.setAge(age);
+        scanner.nextLine();
+
+        System.out.print("Nasadte si sluchadla. Ked budete pocut akykolvek zvuk, stlacte ENTER.");
+        System.out.print("\nTest spustite stlacenim klavesy ENTER.");
+        scanner.nextLine();
+
+        //scanner.close();
+
 
         Thread soundThread = new Thread(() -> {
             try {
@@ -149,7 +165,26 @@ public class Test {
         });
         soundThread.start();
         //System.out.println("TESTING");
-        getEnter();
+        //getEnter();
+
+        String response = "";
+
+        //response = scanner.nextLine();
+        while (!testFinished) {
+            if (scanner.hasNextLine() && !testFinished) {
+                response = scanner.nextLine();
+                if (response.equals("")) {
+                    soundList.get(currentlyPlayingSoundIndex).markAsHeard();
+                    LocalTime currentTime = LocalTime.now();
+
+                    user.getResults().get(user.getResults().size() - 1).markClick(currentTime.format(timeFormatter));
+                    System.out.println("Enter key pressed");
+                }
+            }
+
+
+        }
+        scanner.close();
 
     }
 
@@ -167,7 +202,7 @@ public class Test {
                     soundList.get(currentlyPlayingSoundIndex).markAsHeard();
                     LocalTime currentTime = LocalTime.now();
 
-                    results.get(results.size() - 1).markClick(currentTime.format(timeFormatter));
+                    user.getResults().get(user.getResults().size() - 1).markClick(currentTime.format(timeFormatter));
                     System.out.println("Enter key pressed");
                 }
             }
@@ -184,9 +219,11 @@ public class Test {
     }
 
     public void printResults() {
+        System.out.println("MENO: " + user.getUsername());
+        System.out.println("VEK: " + user.getAge());
         System.out.println("\nVYSLEDKY:");
-        for (ResultEntry entry : results) {
-            System.out.println("\nZvuk: " + entry.getSound().getName() + ", Dlzka: " + entry.getDuration() + ", Cas zaciatku prehratia: " + entry.getTimeStarted() + ", Hlasitost: " + entry.getVolume());
+        for (ResultEntry entry : user.getResults()) {
+            System.out.println("\nZvuk: " + entry.getSoundName() + "(" + entry.getSoundPath() + "), Dlzka: " + entry.getDuration() + ", Cas zaciatku prehratia: " + entry.getTimeStarted() + ", Hlasitost: " + entry.getVolume());
             for (String click : entry.getClicks()) {
                 System.out.println("\n  Klik: " + click);
             }
