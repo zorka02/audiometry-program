@@ -2,9 +2,11 @@ import javax.sound.sampled.*;
 import java.awt.event.KeyEvent;
 import java.awt.event.KeyListener;
 import java.io.IOException;
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
 import java.util.*;
 
-public class Test implements KeyListener {
+public class Test {
 
     private List<Sound> soundList = new ArrayList<>();
     private Sound currentlyPlayingSound = null;
@@ -14,10 +16,12 @@ public class Test implements KeyListener {
     private boolean testFinished = false;
     private int upperBound;
     private int lowerBound;
+    private DateTimeFormatter timeFormatter = DateTimeFormatter.ofPattern("HH:mm:ss");
+    private List<ResultEntry> results = new ArrayList<>();
+    int currentVolumeIndex = 0;
+    private float[] volumeLevels;
 
-    private int[] volumeLevels;
-
-    public Test (int lowerBound, int upperBound, int[] volumeLevels) throws UnsupportedAudioFileException, IOException, LineUnavailableException {
+    public Test (int lowerBound, int upperBound, float[] volumeLevels) throws UnsupportedAudioFileException, IOException, LineUnavailableException {
 
         this.playlist = new Playlist();
         this.clip = AudioSystem.getClip();
@@ -56,7 +60,16 @@ public class Test implements KeyListener {
         clip.close();
         currentlyPlayingSound = soundList.get(currentlyPlayingSoundIndex);
         System.out.println(currentlyPlayingSound.getName());
-        clip.open(AudioSystem.getAudioInputStream(currentlyPlayingSound.getFile()));
+
+        AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(currentlyPlayingSound.getFile());
+        AudioFormat format = audioInputStream.getFormat();
+        clip.open(audioInputStream);
+
+        LocalTime currentTime = LocalTime.now();
+        int frameLength = clip.getFrameLength();
+        float durationInSeconds = (frameLength+ 0.0f) / format.getFrameRate();
+
+        results.add(new ResultEntry(currentlyPlayingSound, durationInSeconds, currentTime.format(timeFormatter), volumeLevels[currentVolumeIndex] ));
         clip.start();
 
 
@@ -91,6 +104,7 @@ public class Test implements KeyListener {
 
 
         int currentRound = 1;
+        currentVolumeIndex = 0;
 
         while (currentRound <= volumeLevels.length){
             initiateSoundList();
@@ -98,6 +112,7 @@ public class Test implements KeyListener {
 
             System.out.println("ROUND " + currentRound);
             currentlyPlayingSoundIndex = 0;
+            setSystemVolume(volumeLevels[currentVolumeIndex]);
             if (!playSound()) return;
             while(currentlyPlayingSoundIndex < soundList.size()){
 
@@ -109,6 +124,7 @@ public class Test implements KeyListener {
             }
 
             currentRound += 1;
+            currentVolumeIndex += 1;
         }
 
 
@@ -149,6 +165,9 @@ public class Test implements KeyListener {
                 response = scanner.nextLine();
                 if (response.equals("")) {
                     soundList.get(currentlyPlayingSoundIndex).markAsHeard();
+                    LocalTime currentTime = LocalTime.now();
+
+                    results.get(results.size() - 1).markClick(currentTime.format(timeFormatter));
                     System.out.println("Enter key pressed");
                 }
             }
@@ -164,21 +183,14 @@ public class Test implements KeyListener {
         }
     }
 
-    @Override
-    public void keyTyped(KeyEvent e) {
-        if (e.getKeyCode() == KeyEvent.VK_ENTER) {
-            System.out.println("Space pressed");
+    public void printResults() {
+        System.out.println("\nVYSLEDKY:");
+        for (ResultEntry entry : results) {
+            System.out.println("\nZvuk: " + entry.getSound().getName() + ", Dlzka: " + entry.getDuration() + ", Cas zaciatku prehratia: " + entry.getTimeStarted() + ", Hlasitost: " + entry.getVolume());
+            for (String click : entry.getClicks()) {
+                System.out.println("\n  Klik: " + click);
+            }
         }
-    }
-
-    @Override
-    public void keyPressed(KeyEvent e) {
-
-    }
-
-    @Override
-    public void keyReleased(KeyEvent e) {
-
     }
 
     public void setSystemVolume(float volume)

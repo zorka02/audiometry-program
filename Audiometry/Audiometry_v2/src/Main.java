@@ -5,11 +5,12 @@ import java.io.IOException;
 public class Main {
     public static void main(String[] args) throws UnsupportedAudioFileException, LineUnavailableException, IOException, InterruptedException {
 
-        int[] levels = {20, 30, 50};
+        float[] levels = {20, 30, 50};
         Test test = new Test(1,5, levels);
         //test.initiateSoundList();
         //test.print();
         test.test();
+        test.printResults();
 
 
 
