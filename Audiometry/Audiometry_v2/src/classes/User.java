@@ -8,6 +8,7 @@ public class User {
     private int age;
     private List<ResultEntry> results = new ArrayList<>();
 
+
     public User() {
 
     }

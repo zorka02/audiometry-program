@@ -233,7 +233,7 @@ public class Test {
         }
 
 
-        FileWriter fileWriter = new FileWriter("src/vysledky.txt", true);
+        FileWriter fileWriter = new FileWriter("./src/vysledky.txt", true);
 
         // Create a BufferedWriter object to write efficiently
         BufferedWriter bufferedWriter = new BufferedWriter(fileWriter);
@@ -273,7 +273,7 @@ public class Test {
             Process pr;
             try
             {
-                pr = rt.exec("src/nircmd.exe" + " setsysvolume " + endVolume);
+                pr = rt.exec("./src/nircmd.exe" + " setsysvolume " + endVolume);
                 //pr = rt.exec("src/nircmd.exe" + " mutesysvolume 0");
 
             }
