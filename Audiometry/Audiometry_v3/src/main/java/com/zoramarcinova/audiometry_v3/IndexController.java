@@ -12,6 +12,7 @@ import javax.sound.sampled.UnsupportedAudioFileException;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.io.IOException;
+import java.net.URISyntaxException;
 
 public class IndexController {
 
@@ -29,10 +30,10 @@ public class IndexController {
         Scene scene = new Scene(fxmlLoader.load(), 670, 500);
         TestNameController testNameController = fxmlLoader.getController();
 
-        float[] levels = {20, 30, 50};
+        float[] levels = {  20, 30, 40, 50};
         try {
             testNameController.setTest(new Test(1,5, levels));
-        } catch (UnsupportedAudioFileException | LineUnavailableException e) {
+        } catch (UnsupportedAudioFileException | LineUnavailableException | URISyntaxException e) {
             throw new RuntimeException(e);
         }
 

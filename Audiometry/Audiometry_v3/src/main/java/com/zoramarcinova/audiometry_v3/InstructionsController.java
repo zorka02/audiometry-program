@@ -28,7 +28,7 @@ public class InstructionsController {
 
     public void startTest(javafx.event.ActionEvent actionEvent) throws IOException, UnsupportedAudioFileException, LineUnavailableException, InterruptedException {
 
-        System.out.println("Username: " + test.getUser().getUsername() + " Age: " + test.getUser().getAge());
+        //System.out.println("Username: " + test.getUser().getUsername() + " Age: " + test.getUser().getAge());
 
         FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("test-sequence.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 670, 500);

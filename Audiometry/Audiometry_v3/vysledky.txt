@@ -108,4 +108,228 @@ Zvuk: Pauza : 2(src/main/resources/pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku 
 Zvuk: Hrom(src/main/resources/sounds/nizke/Thunder_Rumble  80Hz), Dlzka: 6.3235626, Cas zaciatku prehratia: 19:36:07, Hlasitost: 20.0
   Klik: 19:36:08
 Zvuk: Pauza : 4(src/main/resources/pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 19:36:14, Hlasitost: 20.0
+______________________________________________________________________________
+MENO: zora
+VEK: 21
+ZACIATOK TESTU: 24-02-2024 22:16:07
+VYSLEDKY:
+Zvuk: Žutie žuvačky(src/main/resources/sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav), Dlzka: 9.184, Cas zaciatku prehratia: 22:16:08, Hlasitost: 20.0
+  Klik: 22:16:12
+  Klik: 22:16:15
+Zvuk: Pauza : 3(src/main/resources/pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 22:16:18, Hlasitost: 20.0
+  Klik: 22:16:19
+Zvuk: Vybrácie telefónu(src/main/resources/sounds/nizke/phone vibration 250 Hz), Dlzka: 1.8144791, Cas zaciatku prehratia: 22:16:21, Hlasitost: 20.0
+  Klik: 22:16:23
+Zvuk: Pauza : 5(src/main/resources/pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 22:16:24, Hlasitost: 20.0
+Zvuk: Jedenie(src/main/resources/sounds/stredne/Sloppy_Eating 1.8Hz), Dlzka: 4.906979, Cas zaciatku prehratia: 22:16:29, Hlasitost: 20.0
+  Klik: 22:16:31
+Zvuk: Pauza : 1(src/main/resources/pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 22:16:35, Hlasitost: 20.0
+Zvuk: Pokladnica(src/main/resources/sounds/stredne/Cash_Register 2.6kHz), Dlzka: 4.066979, Cas zaciatku prehratia: 22:16:37, Hlasitost: 20.0
+  Klik: 22:16:38
+Zvuk: Pauza : 5(src/main/resources/pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 22:16:41, Hlasitost: 20.0
+  Klik: 22:16:45
+Zvuk: Zvuk cikád(src/main/resources/sounds/vysoke/Crickets_chirping. 8-8.5kHz), Dlzka: 8.926063, Cas zaciatku prehratia: 22:16:47, Hlasitost: 20.0
+  Klik: 22:16:50
+Zvuk: Pauza : 3(src/main/resources/pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 22:16:57, Hlasitost: 20.0
+Zvuk: Spievanie vtáka(src/main/resources/sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz), Dlzka: 5.2767572, Cas zaciatku prehratia: 22:17:00, Hlasitost: 20.0
+  Klik: 22:17:05
+Zvuk: Pauza : 2(src/main/resources/pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 22:17:06, Hlasitost: 20.0
+Zvuk: Hrom(src/main/resources/sounds/nizke/Thunder_Rumble  80Hz), Dlzka: 6.3235626, Cas zaciatku prehratia: 22:17:09, Hlasitost: 20.0
+  Klik: 22:17:11
+Zvuk: Pauza : 5(src/main/resources/pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 22:17:16, Hlasitost: 20.0
+Zvuk: Vietor(src/main/resources/sounds/nizke/wind2. 35-45Hz.wav), Dlzka: 11.2213545, Cas zaciatku prehratia: 22:17:21, Hlasitost: 20.0
+  Klik: 22:17:24
+Zvuk: Pauza : 3(src/main/resources/pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 22:17:33, Hlasitost: 20.0
+Zvuk: Slon(src/main/resources/sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 22:17:37, Hlasitost: 20.0
+Zvuk: Pauza : 2(src/main/resources/pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 22:17:40, Hlasitost: 20.0
+Zvuk: Slon(src/main/resources/sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 22:17:43, Hlasitost: 30.0
+Zvuk: Pauza : 3(src/main/resources/pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 22:17:46, Hlasitost: 30.0
+Zvuk: Slon(src/main/resources/sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 22:17:50, Hlasitost: 50.0
+  Klik: 22:17:52
+Zvuk: Pauza : 3(src/main/resources/pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 22:17:54, Hlasitost: 50.0
+______________________________________________________________________________
+MENO: Natalia Marcinova
+VEK: 15
+ZACIATOK TESTU: 25-02-2024 16:45:43
+VYSLEDKY:
+Zvuk: Pokladnica(src/main/resources/sounds/stredne/Cash_Register 2.6kHz), Dlzka: 4.066979, Cas zaciatku prehratia: 16:45:43, Hlasitost: 20.0
+  Klik: 16:45:46
+Zvuk: Pauza : 2(src/main/resources/pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:45:48, Hlasitost: 20.0
+Zvuk: Hrom(src/main/resources/sounds/nizke/Thunder_Rumble  80Hz), Dlzka: 6.3235626, Cas zaciatku prehratia: 16:45:51, Hlasitost: 20.0
+  Klik: 16:45:55
+Zvuk: Pauza : 4(src/main/resources/pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 16:45:58, Hlasitost: 20.0
+Zvuk: Spievanie vtáka(src/main/resources/sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz), Dlzka: 5.2767572, Cas zaciatku prehratia: 16:46:03, Hlasitost: 20.0
+  Klik: 16:46:07
+Zvuk: Pauza : 4(src/main/resources/pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 16:46:09, Hlasitost: 20.0
+Zvuk: Jedenie(src/main/resources/sounds/stredne/Sloppy_Eating 1.8Hz), Dlzka: 4.906979, Cas zaciatku prehratia: 16:46:14, Hlasitost: 20.0
+  Klik: 16:46:17
+Zvuk: Pauza : 2(src/main/resources/pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:46:20, Hlasitost: 20.0
+Zvuk: Vietor(src/main/resources/sounds/nizke/wind2. 35-45Hz.wav), Dlzka: 11.2213545, Cas zaciatku prehratia: 16:46:23, Hlasitost: 20.0
+  Klik: 16:46:27
+Zvuk: Pauza : 3(src/main/resources/pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 16:46:35, Hlasitost: 20.0
+Zvuk: Slon(src/main/resources/sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 16:46:39, Hlasitost: 20.0
+  Klik: 16:46:41
+Zvuk: Pauza : 2(src/main/resources/pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:46:42, Hlasitost: 20.0
+Zvuk: Žutie žuvačky(src/main/resources/sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav), Dlzka: 9.184, Cas zaciatku prehratia: 16:46:45, Hlasitost: 20.0
+  Klik: 16:46:48
+Zvuk: Pauza : 2(src/main/resources/pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:46:55, Hlasitost: 20.0
+Zvuk: Vybrácie telefónu(src/main/resources/sounds/nizke/phone vibration 250 Hz), Dlzka: 1.8144791, Cas zaciatku prehratia: 16:46:58, Hlasitost: 20.0
+  Klik: 16:47:00
+Zvuk: Pauza : 5(src/main/resources/pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 16:47:01, Hlasitost: 20.0
+Zvuk: Zvuk cikád(src/main/resources/sounds/vysoke/Crickets_chirping. 8-8.5kHz), Dlzka: 8.926063, Cas zaciatku prehratia: 16:47:06, Hlasitost: 20.0
+  Klik: 16:47:09
+Zvuk: Pauza : 3(src/main/resources/pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 16:47:16, Hlasitost: 20.0
+______________________________________________________________________________
+MENO: zorka
+VEK: 21
+ZACIATOK TESTU: 25-02-2024 20:40:02
+VYSLEDKY:
+Zvuk: Zvuk cikád(sounds/vysoke/Crickets_chirping. 8-8.5kHz), Dlzka: 8.926063, Cas zaciatku prehratia: 20:40:03, Hlasitost: 20.0
+  Klik: 20:40:04
+Zvuk: Pauza : 5(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 20:40:12, Hlasitost: 20.0
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1.8Hz), Dlzka: 4.906979, Cas zaciatku prehratia: 20:40:18, Hlasitost: 20.0
+  Klik: 20:40:19
+  Klik: 20:40:23
+Zvuk: Pauza : 1(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 20:40:23, Hlasitost: 20.0
+Zvuk: Vietor(sounds/nizke/wind2. 35-45Hz.wav), Dlzka: 11.2213545, Cas zaciatku prehratia: 20:40:25, Hlasitost: 20.0
+  Klik: 20:40:28
+Zvuk: Pauza : 5(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 20:40:37, Hlasitost: 20.0
+Zvuk: Spievanie vtáka(sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz), Dlzka: 5.2767572, Cas zaciatku prehratia: 20:40:43, Hlasitost: 20.0
+  Klik: 20:40:44
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 20:40:49, Hlasitost: 20.0
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz), Dlzka: 6.3235626, Cas zaciatku prehratia: 20:40:52, Hlasitost: 20.0
+  Klik: 20:40:54
+Zvuk: Pauza : 2(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 20:40:59, Hlasitost: 20.0
+Zvuk: Pokladnica(sounds/stredne/Cash_Register 2.6kHz), Dlzka: 4.066979, Cas zaciatku prehratia: 20:41:02, Hlasitost: 20.0
+  Klik: 20:41:03
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 20:41:06, Hlasitost: 20.0
+Zvuk: Žutie žuvačky(sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav), Dlzka: 9.184, Cas zaciatku prehratia: 20:41:11, Hlasitost: 20.0
+  Klik: 20:41:13
+  Klik: 20:41:18
+Zvuk: Pauza : 1(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 20:41:21, Hlasitost: 20.0
+Zvuk: Vybrácie telefónu(sounds/nizke/phone vibration 250 Hz), Dlzka: 1.8144791, Cas zaciatku prehratia: 20:41:23, Hlasitost: 20.0
+  Klik: 20:41:24
+Zvuk: Pauza : 5(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 20:41:25, Hlasitost: 20.0
+Zvuk: Slon(sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 20:41:31, Hlasitost: 20.0
+  Klik: 20:41:32
+Zvuk: Pauza : 2(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 20:41:34, Hlasitost: 20.0
+______________________________________________________________________________
+MENO: z
+VEK: 1
+ZACIATOK TESTU: 26-02-2024 02:40:30
+VYSLEDKY:
+Zvuk: Vybrácie telefónu(sounds/nizke/phone vibration 250 Hz), Dlzka: 1.8144791, Cas zaciatku prehratia: 02:40:31, Hlasitost: 20.0
+  Klik: 02:40:32
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 02:40:33, Hlasitost: 20.0
+  Klik: 02:40:36
+  Klik: 02:40:37
+Zvuk: Zvuk cikád(sounds/vysoke/Crickets_chirping. 8-8.5kHz), Dlzka: 8.926063, Cas zaciatku prehratia: 02:40:37, Hlasitost: 20.0
+  Klik: 02:40:39
+  Klik: 02:40:42
+Zvuk: Pauza : 5(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 02:40:47, Hlasitost: 20.0
+Zvuk: Pokladnica(sounds/stredne/Cash_Register 2.6kHz), Dlzka: 4.066979, Cas zaciatku prehratia: 02:40:52, Hlasitost: 20.0
+  Klik: 02:40:53
+  Klik: 02:40:54
+Zvuk: Pauza : 1(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 02:40:57, Hlasitost: 20.0
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz), Dlzka: 6.3235626, Cas zaciatku prehratia: 02:40:58, Hlasitost: 20.0
+  Klik: 02:41:00
+  Klik: 02:41:01
+Zvuk: Pauza : 1(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 02:41:05, Hlasitost: 20.0
+Zvuk: Žutie žuvačky(sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav), Dlzka: 9.184, Cas zaciatku prehratia: 02:41:07, Hlasitost: 20.0
+  Klik: 02:41:08
+  Klik: 02:41:09
+Zvuk: Pauza : 5(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 02:41:17, Hlasitost: 20.0
+Zvuk: Spievanie vtáka(sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz), Dlzka: 5.2767572, Cas zaciatku prehratia: 02:41:22, Hlasitost: 20.0
+  Klik: 02:41:24
+  Klik: 02:41:25
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 02:41:28, Hlasitost: 20.0
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1.8Hz), Dlzka: 4.906979, Cas zaciatku prehratia: 02:41:33, Hlasitost: 20.0
+  Klik: 02:41:34
+Zvuk: Pauza : 2(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 02:41:38, Hlasitost: 20.0
+Zvuk: Slon(sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 02:41:41, Hlasitost: 20.0
+  Klik: 02:41:43
+Zvuk: Pauza : 5(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 02:41:44, Hlasitost: 20.0
+Zvuk: Vietor(sounds/nizke/wind2. 35-45Hz.wav), Dlzka: 11.2213545, Cas zaciatku prehratia: 02:41:50, Hlasitost: 20.0
+  Klik: 02:41:52
+  Klik: 02:41:55
+Zvuk: Pauza : 1(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 02:42:02, Hlasitost: 20.0
+______________________________________________________________________________
+MENO: z2
+VEK: 2
+ZACIATOK TESTU: 26-02-2024 11:43:32
+VYSLEDKY:
+Zvuk: Vybrácie telefónu(sounds/nizke/phone vibration 250 Hz), Dlzka: 1.8144791, Cas zaciatku prehratia: 11:43:32, Hlasitost: 20.0
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:43:35, Hlasitost: 20.0
+Zvuk: Spievanie vtáka(sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz), Dlzka: 5.2767572, Cas zaciatku prehratia: 11:43:39, Hlasitost: 20.0
+Zvuk: Pauza : 2(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 11:43:45, Hlasitost: 20.0
+Zvuk: Pokladnica(sounds/stredne/Cash_Register 2.6kHz), Dlzka: 4.066979, Cas zaciatku prehratia: 11:43:48, Hlasitost: 20.0
+  Klik: 11:43:50
+Zvuk: Pauza : 2(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 11:43:53, Hlasitost: 20.0
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz), Dlzka: 6.3235626, Cas zaciatku prehratia: 11:43:55, Hlasitost: 20.0
+  Klik: 11:43:58
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 11:44:02, Hlasitost: 20.0
+Zvuk: Žutie žuvačky(sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav), Dlzka: 9.184, Cas zaciatku prehratia: 11:44:06, Hlasitost: 20.0
+  Klik: 11:44:08
+  Klik: 11:44:13
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:44:16, Hlasitost: 20.0
+  Klik: 11:44:17
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1.8Hz), Dlzka: 4.906979, Cas zaciatku prehratia: 11:44:20, Hlasitost: 20.0
+  Klik: 11:44:22
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:44:26, Hlasitost: 20.0
+  Klik: 11:44:26
+Zvuk: Vietor(sounds/nizke/wind2. 35-45Hz.wav), Dlzka: 11.2213545, Cas zaciatku prehratia: 11:44:30, Hlasitost: 20.0
+  Klik: 11:44:33
+  Klik: 11:44:40
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 11:44:42, Hlasitost: 20.0
+Zvuk: Zvuk cikád(sounds/vysoke/Crickets_chirping. 8-8.5kHz), Dlzka: 8.926063, Cas zaciatku prehratia: 11:44:46, Hlasitost: 20.0
+  Klik: 11:44:50
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 11:44:55, Hlasitost: 20.0
+  Klik: 11:44:57
+Zvuk: Slon(sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 11:44:59, Hlasitost: 20.0
+  Klik: 11:45:00
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 11:45:02, Hlasitost: 20.0
+  Klik: 11:45:05
+Zvuk: Vybrácie telefónu(sounds/nizke/phone vibration 250 Hz), Dlzka: 1.8144791, Cas zaciatku prehratia: 11:45:06, Hlasitost: 30.0
+  Klik: 11:45:08
+Zvuk: Pauza : 1(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 11:45:09, Hlasitost: 30.0
+Zvuk: Spievanie vtáka(sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz), Dlzka: 5.2767572, Cas zaciatku prehratia: 11:45:10, Hlasitost: 30.0
+  Klik: 11:45:12
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:45:16, Hlasitost: 30.0
+______________________________________________________________________________
+MENO: z
+VEK: 3
+ZACIATOK TESTU: 26-02-2024 11:51:22
+VYSLEDKY:
+Zvuk: Vietor(sounds/nizke/wind2. 35-45Hz.wav), Dlzka: 11.2213545, Cas zaciatku prehratia: 11:51:22, Hlasitost: 20.0
+  Klik: 11:51:30
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 11:51:34, Hlasitost: 20.0
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1.8Hz), Dlzka: 4.906979, Cas zaciatku prehratia: 11:51:38, Hlasitost: 20.0
+  Klik: 11:51:40
+Zvuk: Pauza : 1(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 11:51:43, Hlasitost: 20.0
+Zvuk: Žutie žuvačky(sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav), Dlzka: 9.184, Cas zaciatku prehratia: 11:51:45, Hlasitost: 20.0
+  Klik: 11:51:47
+Zvuk: Pauza : 2(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 11:51:55, Hlasitost: 20.0
+Zvuk: Slon(sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 11:51:58, Hlasitost: 20.0
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:52:01, Hlasitost: 20.0
+Zvuk: Vybrácie telefónu(sounds/nizke/phone vibration 250 Hz), Dlzka: 1.8144791, Cas zaciatku prehratia: 11:52:06, Hlasitost: 20.0
+  Klik: 11:52:08
+Zvuk: Pauza : 5(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 11:52:08, Hlasitost: 20.0
+Zvuk: Zvuk cikád(sounds/vysoke/Crickets_chirping. 8-8.5kHz), Dlzka: 8.926063, Cas zaciatku prehratia: 11:52:14, Hlasitost: 20.0
+  Klik: 11:52:19
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:52:23, Hlasitost: 20.0
+Zvuk: Spievanie vtáka(sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz), Dlzka: 5.2767572, Cas zaciatku prehratia: 11:52:28, Hlasitost: 20.0
+  Klik: 11:52:32
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 11:52:34, Hlasitost: 20.0
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz), Dlzka: 6.3235626, Cas zaciatku prehratia: 11:52:37, Hlasitost: 20.0
+  Klik: 11:52:40
+Zvuk: Pauza : 3(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 11:52:44, Hlasitost: 20.0
+Zvuk: Pokladnica(sounds/stredne/Cash_Register 2.6kHz), Dlzka: 4.066979, Cas zaciatku prehratia: 11:52:48, Hlasitost: 20.0
+  Klik: 11:52:50
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:52:53, Hlasitost: 20.0
+Zvuk: Slon(sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 11:52:57, Hlasitost: 30.0
+Zvuk: Pauza : 2(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 11:53:01, Hlasitost: 30.0
+Zvuk: Slon(sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 11:53:03, Hlasitost: 40.0
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:53:07, Hlasitost: 40.0
+Zvuk: Slon(sounds/stredne/elephant 550Hz), Dlzka: 2.8189793, Cas zaciatku prehratia: 11:53:11, Hlasitost: 50.0
+Zvuk: Pauza : 4(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 11:53:15, Hlasitost: 50.0
 _______________________________________

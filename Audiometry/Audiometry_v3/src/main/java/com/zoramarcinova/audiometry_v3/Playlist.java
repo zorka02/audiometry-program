@@ -2,6 +2,7 @@ package com.zoramarcinova.audiometry_v3;
 
 import javax.sound.sampled.UnsupportedAudioFileException;
 import java.io.IOException;
+import java.net.URISyntaxException;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -10,24 +11,24 @@ public class Playlist {
 
     private List<Sound> list = null;
 
-    public Playlist() throws UnsupportedAudioFileException, IOException {
+    public Playlist() throws UnsupportedAudioFileException, IOException, URISyntaxException {
         this.list = new ArrayList<>();
-        this.list.add(new Sound("src/main/resources/sounds/nizke/phone vibration 250 Hz", Frequency.LOW, "Vybrácie telefónu"));
-        this.list.add(new Sound("src/main/resources/sounds/nizke/Thunder_Rumble  80Hz", Frequency.LOW, "Hrom"));
-        this.list.add(new Sound("src/main/resources/sounds/nizke/wind2. 35-45Hz.wav", Frequency.LOW, "Vietor"));
+        this.list.add(new Sound("sounds/nizke/phone vibration 250 Hz", Frequency.LOW, "Vybrácie telefónu"));
+        this.list.add(new Sound("sounds/nizke/Thunder_Rumble  80Hz", Frequency.LOW, "Hrom"));
+        this.list.add(new Sound("sounds/nizke/wind2. 35-45Hz.wav", Frequency.LOW, "Vietor"));
 
-        this.list.add(new Sound("src/main/resources/sounds/stredne/Cash_Register 2.6kHz", Frequency.MEDIUM, "Pokladnica"));
-        this.list.add(new Sound("src/main/resources/sounds/stredne/elephant 550Hz", Frequency.MEDIUM,"Slon"));
-        this.list.add(new Sound("src/main/resources/sounds/stredne/Sloppy_Eating 1.8Hz", Frequency.MEDIUM, "Jedenie"));
+        this.list.add(new Sound("sounds/stredne/Cash_Register 2.6kHz", Frequency.MEDIUM, "Pokladnica"));
+        this.list.add(new Sound("sounds/stredne/elephant 550Hz", Frequency.MEDIUM,"Slon"));
+        this.list.add(new Sound("sounds/stredne/Sloppy_Eating 1.8Hz", Frequency.MEDIUM, "Jedenie"));
 
-        this.list.add(new Sound("src/main/resources/sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz", Frequency.HIGH, "Spievanie vtáka"));
-        this.list.add(new Sound("src/main/resources/sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav", Frequency.HIGH, "Žutie žuvačky"));
-        this.list.add(new Sound("src/main/resources/sounds/vysoke/Crickets_chirping. 8-8.5kHz", Frequency.HIGH, "Zvuk cikád"));
+        this.list.add(new Sound("sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz", Frequency.HIGH, "Spievanie vtáka"));
+        this.list.add(new Sound("sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav", Frequency.HIGH, "Žutie žuvačky"));
+        this.list.add(new Sound("sounds/vysoke/Crickets_chirping. 8-8.5kHz", Frequency.HIGH, "Zvuk cikád"));
 
     }
 
 
-    public void addSound(String path, Frequency frequency, String name) throws UnsupportedAudioFileException, IOException {
+    public void addSound(String path, Frequency frequency, String name) throws UnsupportedAudioFileException, IOException, URISyntaxException {
         this.list.add(new Sound(path, frequency,name));
     }
 

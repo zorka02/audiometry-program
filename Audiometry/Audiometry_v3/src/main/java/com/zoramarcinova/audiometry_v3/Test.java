@@ -4,9 +4,11 @@ import javafx.beans.property.BooleanProperty;
 import javafx.beans.property.SimpleBooleanProperty;
 
 import javax.sound.sampled.*;
-import java.io.BufferedWriter;
-import java.io.FileWriter;
-import java.io.IOException;
+import java.io.*;
+import java.net.URISyntaxException;
+import java.net.URL;
+import java.nio.file.Files;
+import java.nio.file.StandardCopyOption;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
@@ -37,14 +39,15 @@ public class Test {
     private Thread soundThread = new Thread(() -> {
         try {
             playAll();
-        } catch (UnsupportedAudioFileException | LineUnavailableException | IOException | InterruptedException e) {
+        } catch (UnsupportedAudioFileException | LineUnavailableException | IOException | InterruptedException |
+                 URISyntaxException e) {
             throw new RuntimeException(e);
         }
     });
 
     private volatile boolean stopPlaying = false;
 
-    public Test (int lowerBound, int upperBound, float[] volumeLevels) throws UnsupportedAudioFileException, IOException, LineUnavailableException {
+    public Test (int lowerBound, int upperBound, float[] volumeLevels) throws UnsupportedAudioFileException, IOException, LineUnavailableException, URISyntaxException {
 
         this.playlist = new Playlist();
         this.clip = AudioSystem.getClip();
@@ -59,7 +62,7 @@ public class Test {
 //    public boolean isTestFinished() {
 //        return testFinished;
 //    }
-    public void initiateSoundList() throws UnsupportedAudioFileException, IOException {
+    public void initiateSoundList() throws UnsupportedAudioFileException, IOException, URISyntaxException {
         soundList.clear();
 
         Collections.shuffle(playlist.getList());
@@ -71,7 +74,7 @@ public class Test {
                 int randomNum = (int) (Math.random() * (upperBound - lowerBound + 1)) + lowerBound;
 
                 //int randomNum = 1;
-                soundList.add(new Sound("src/main/resources/pauses/pause" + randomNum + ".wav", Frequency.LOW, "Pauza : " + randomNum));
+                soundList.add(new Sound("pauses/pause" + randomNum + ".wav", Frequency.LOW, "Pauza : " + randomNum));
             }
 
 
@@ -136,7 +139,7 @@ public class Test {
 
 
 
-    public void playAll() throws UnsupportedAudioFileException, LineUnavailableException, IOException, InterruptedException {
+    public void playAll() throws UnsupportedAudioFileException, LineUnavailableException, IOException, InterruptedException, URISyntaxException {
         LocalDateTime currentTime = LocalDateTime.now();
         user.setDateStarted(currentTime.format(startTimeFormatter));
 
@@ -257,7 +260,7 @@ public class Test {
         LocalTime currentTime = LocalTime.now();
 
         user.getResults().get(user.getResults().size() - 1).markClick(currentTime.format(timeFormatter));
-        System.out.println("Heard button pressed");
+        //System.out.println("Heard button pressed");
     }
 
     public void print() {
@@ -267,15 +270,15 @@ public class Test {
     }
 
     public void writeResults() throws IOException {
-        System.out.println("MENO: " + user.getUsername());
-        System.out.println("VEK: " + user.getAge());
-        System.out.println("\nVYSLEDKY:");
-        for (ResultEntry entry : user.getResults()) {
-            System.out.println("\nZvuk: " + entry.getSoundName() + "(" + entry.getSoundPath() + "), Dlzka: " + entry.getDuration() + ", Cas zaciatku prehratia: " + entry.getTimeStarted() + ", Hlasitost: " + entry.getVolume());
-            for (String click : entry.getClicks()) {
-                System.out.println("\n  Klik: " + click);
-            }
-        }
+//        System.out.println("MENO: " + user.getUsername());
+//        System.out.println("VEK: " + user.getAge());
+//        System.out.println("\nVYSLEDKY:");
+//        for (ResultEntry entry : user.getResults()) {
+//            System.out.println("\nZvuk: " + entry.getSoundName() + "(" + entry.getSoundPath() + "), Dlzka: " + entry.getDuration() + ", Cas zaciatku prehratia: " + entry.getTimeStarted() + ", Hlasitost: " + entry.getVolume());
+//            for (String click : entry.getClicks()) {
+//                System.out.println("\n  Klik: " + click);
+//            }
+//        }
 
 
         FileWriter fileWriter = new FileWriter("./vysledky.txt", true);
@@ -316,10 +319,36 @@ public class Test {
             double endVolume = 655.35 * volume;
 
             Runtime rt = Runtime.getRuntime();
-            Process pr;
+
+            URL resourceUrl = Test.class.getResource("nircmd.exe");
+            if (resourceUrl == null) {
+                throw new IllegalArgumentException("Resource file not found: nircmd.exe");
+            }
+            //String filePath = new File(resourceUrl.getFile()).getPath();
+
+
+            File filePath = null;
+            try {
+                filePath = File.createTempFile("nircmd", ".exe");
+            } catch (IOException e) {
+                throw new RuntimeException(e);
+            }
+            filePath.deleteOnExit(); // Delete the temporary file when the JVM exits
+
+            // Copy the contents of nircmd.exe to the temporary file
+            try (InputStream inputStream = resourceUrl.openStream()) {
+                Files.copy(inputStream, filePath.toPath(), StandardCopyOption.REPLACE_EXISTING);
+            } catch (IOException e) {
+                throw new RuntimeException(e);
+            }
+
+
+            //Process pr;
+            String[] command = {filePath.getPath(), "setsysvolume", String.valueOf(endVolume)};
             try
             {
-                pr = rt.exec("src/main/resources/nircmd.exe" + " setsysvolume " + endVolume);
+                rt.exec(command);
+                //pr = rt.exec("src/main/resources/nircmd.exe" + " setsysvolume " + endVolume);
                 //pr = rt.exec("src/nircmd.exe" + " mutesysvolume 0");
 
             }
@@ -327,6 +356,8 @@ public class Test {
             {
                 e.printStackTrace();
             }
+
+
         }
     }
 
