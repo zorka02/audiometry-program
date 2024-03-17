@@ -19,6 +19,7 @@ import java.util.Properties;
 
 public class IndexController {
 
+
     private Stage stage;
 //    @FXML
 //    private Button indexTestButton;
