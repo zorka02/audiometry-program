@@ -9,14 +9,12 @@ import java.net.URISyntaxException;
 import java.net.URL;
 import java.nio.file.Files;
 import java.nio.file.StandardCopyOption;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import java.util.Scanner;
 
 
 public class Test {
@@ -34,7 +32,7 @@ public class Test {
     private DateTimeFormatter startTimeFormatter = DateTimeFormatter.ofPattern("dd-MM-yyyy HH:mm:ss");
     private User user;
     private int currentVolumeIndex = 0;
-    private float[] volumeLevels;
+    private int[] volumeLevels;
 
     private Thread soundThread = new Thread(() -> {
         try {
@@ -47,7 +45,7 @@ public class Test {
 
     private volatile boolean stopPlaying = false;
 
-    public Test (int lowerBound, int upperBound, float[] volumeLevels) throws UnsupportedAudioFileException, IOException, LineUnavailableException, URISyntaxException {
+    public Test (int lowerBound, int upperBound, int[] volumeLevels) throws UnsupportedAudioFileException, IOException, LineUnavailableException, URISyntaxException {
 
         this.playlist = new Playlist();
         this.clip = AudioSystem.getClip();
@@ -65,16 +63,16 @@ public class Test {
     public void initiateSoundList() throws UnsupportedAudioFileException, IOException, URISyntaxException {
         soundList.clear();
 
-        Collections.shuffle(playlist.getList());
+        List<Sound> tempList = new ArrayList<>(playlist.getSoundtrackList());
 
-        for (Sound sound : playlist.getList()) {
+        Collections.shuffle(tempList);
+
+        for (Sound sound : tempList) {
             if (!sound.isHeard()) {
+                int randomIndex = (int) (Math.random() * 5);
+
+                soundList.add(playlist.getPauseList().get(randomIndex));
                 soundList.add(sound);
-
-                int randomNum = (int) (Math.random() * (upperBound - lowerBound + 1)) + lowerBound;
-
-                //int randomNum = 1;
-                soundList.add(new Sound("pauses/pause" + randomNum + ".wav", Frequency.LOW, "Pauza : " + randomNum));
             }
 
 
@@ -93,7 +91,7 @@ public class Test {
         if (isStopPlaying()) return false;
         currentlyPlayingSound = soundList.get(currentlyPlayingSoundIndex);
         //System.out.println(currentlyPlayingSound.getName());
-
+        currentlyPlayingSound.setVolume(volumeLevels[currentVolumeIndex]);
         AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(currentlyPlayingSound.getFile());
         AudioFormat format = audioInputStream.getFormat();
         clip.open(audioInputStream);
@@ -140,6 +138,9 @@ public class Test {
 
 
     public void playAll() throws UnsupportedAudioFileException, LineUnavailableException, IOException, InterruptedException, URISyntaxException {
+        if(playlist.getSoundtrackList().size() == 0) {
+            throw new RuntimeException("Error: No sounds to play.");
+        }
         LocalDateTime currentTime = LocalDateTime.now();
         user.setDateStarted(currentTime.format(startTimeFormatter));
 
@@ -148,7 +149,10 @@ public class Test {
 
         while (currentRound <= volumeLevels.length){
             initiateSoundList();
-            if(soundList.size() == 0) break;
+            if (currentRound == 1) {
+                soundList.remove(0);
+            }
+
 
             //System.out.println("ROUND " + currentRound);
             currentlyPlayingSoundIndex = 0;
@@ -168,8 +172,9 @@ public class Test {
             currentRound += 1;
             currentVolumeIndex += 1;
         }
+        user.setPlaylist(this.playlist);
         testFinished.set(true);
-        //System.out.println("Testovanie bolo ukonecene. Stlacte ENTER.");
+
 
     }
 
@@ -182,49 +187,7 @@ public class Test {
     }
 
     public void test() {
-
-//        user = new User();
-//
-//        Scanner scanner = new Scanner(System.in);
-//        System.out.print("Zadajte svoje meno: ");
-//        String name = scanner.nextLine();
-//        user.setUsername(name);
-//
-//        System.out.print("Zadajte svoj vek: ");
-//        int age = scanner.nextInt();
-//        user.setAge(age);
-//        scanner.nextLine();
-//
-//        System.out.print("Nasadte si sluchadla. Ked budete pocut akykolvek zvuk, stlacte ENTER.");
-//        System.out.print("\nTest spustite stlacenim klavesy ENTER.");
-//        scanner.nextLine();
-
-        //scanner.close();
-
-
-
         soundThread.start();
-        //System.out.println("TESTING");
-        //getEnter();
-
-//        String response = "";
-//
-//        //response = scanner.nextLine();
-//        while (!testFinished) {
-//            if (scanner.hasNextLine() && !testFinished) {
-//                response = scanner.nextLine();
-//                if (response.equals("")) {
-//                    soundList.get(currentlyPlayingSoundIndex).markAsHeard();
-//                    LocalTime currentTime = LocalTime.now();
-//
-//                    user.getResults().get(user.getResults().size() - 1).markClick(currentTime.format(timeFormatter));
-//                    System.out.println("Enter key pressed");
-//                }
-//            }
-//
-//
-//        }
-//        scanner.close();
 
     }
 
@@ -232,28 +195,6 @@ public class Test {
         return this.clip;
     }
 
-//    public void getEnter() {
-//
-//        Scanner scanner = new Scanner(System.in);
-//        String response = "";
-//
-//        //response = scanner.nextLine();
-//        while (!testFinished) {
-//            if (scanner.hasNextLine() && !testFinished) {
-//                response = scanner.nextLine();
-//                if (response.equals("")) {
-//                    soundList.get(currentlyPlayingSoundIndex).markAsHeard();
-//                    LocalTime currentTime = LocalTime.now();
-//
-//                    user.getResults().get(user.getResults().size() - 1).markClick(currentTime.format(timeFormatter));
-//                    System.out.println("Enter key pressed");
-//                }
-//            }
-//
-//
-//        }
-//        scanner.close();
-//    }
 
     public void markPressButton() {
         soundList.get(currentlyPlayingSoundIndex).markAsHeard();
@@ -279,14 +220,20 @@ public class Test {
 //                System.out.println("\n  Klik: " + click);
 //            }
 //        }
+//        System.out.println("\n\nCSV:");
+//        for (Sound sound : playlist.getSoundtrackList()) {
+//            System.out.println("\nZvuk: " + sound.getName() + "(" + sound.getPath() + "), Hlasitost posledneho prehratia: "  + sound.getVolume() + " Reakcia: " + sound.isHeard());
+//        }
+//
+//        for (Sound pause : playlist.getPauseList()) {
+//            System.out.println("\nZvuk: " + pause.getName() + "(" + pause.getPath() + "), Hlasitost posledneho prehratia: -  Reakcia: " + pause.isHeard());
+//        }
 
 
-        FileWriter fileWriter = new FileWriter("./vysledky.txt", true);
 
-        // Create a BufferedWriter object to write efficiently
+        FileWriter fileWriter = new FileWriter("./vysledky_priebeh_testu.txt", true);
         BufferedWriter bufferedWriter = new BufferedWriter(fileWriter);
 
-        // Write text into the file
         bufferedWriter.write("_______________________________________");
 
 
@@ -302,12 +249,38 @@ public class Test {
         }
 
         bufferedWriter.write("\n_______________________________________");
-        // Close the BufferedWriter to flush and release resources
         bufferedWriter.close();
+
+        FileWriter fileWriter2 = new FileWriter("./vysledky_tabulky.csv", true);
+        BufferedWriter bufferedWriter2 = new BufferedWriter(fileWriter2);
+
+        bufferedWriter2.write("\n\nMENO:," + user.getUsername());
+        bufferedWriter2.write("\nVEK:," + user.getAge());
+        bufferedWriter2.write("\nZACIATOK TESTU:," + user.getDateStarted());
+        bufferedWriter2.write("\nZVUK,POSLEDNA ZACHYTENA HLASITOST,REAKCIA\n");
+        for (Sound sound : playlist.getSoundtrackList()) {
+            if(sound.isHeard()) {
+                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + ")," + sound.getVolume() + ",ano");
+            } else {
+                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + ")," + sound.getVolume() + ",nie");
+            }
+        }
+        for (Sound sound : playlist.getPauseList()) {
+            if(sound.isHeard()) {
+                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + "), - ,ano");
+            } else {
+                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + "), - ,nie");
+            }
+        }
+        bufferedWriter2.close();
+
+
+
+
     }
 
 
-    public void setSystemVolume(float volume)
+    public void setSystemVolume(int volume)
     {
         if(volume < 0 || volume > 100)
         {
@@ -333,9 +306,9 @@ public class Test {
             } catch (IOException e) {
                 throw new RuntimeException(e);
             }
-            filePath.deleteOnExit(); // Delete the temporary file when the JVM exits
+            filePath.deleteOnExit();
 
-            // Copy the contents of nircmd.exe to the temporary file
+
             try (InputStream inputStream = resourceUrl.openStream()) {
                 Files.copy(inputStream, filePath.toPath(), StandardCopyOption.REPLACE_EXISTING);
             } catch (IOException e) {
@@ -344,9 +317,11 @@ public class Test {
 
 
             //Process pr;
+            String[] unmuteCommand = {filePath.getPath(), "mutesysvolume", "0"};
             String[] command = {filePath.getPath(), "setsysvolume", String.valueOf(endVolume)};
             try
             {
+                rt.exec(unmuteCommand);
                 rt.exec(command);
                 //pr = rt.exec("src/main/resources/nircmd.exe" + " setsysvolume " + endVolume);
                 //pr = rt.exec("src/nircmd.exe" + " mutesysvolume 0");

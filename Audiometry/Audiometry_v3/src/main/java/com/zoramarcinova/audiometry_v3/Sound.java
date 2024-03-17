@@ -20,18 +20,11 @@ public class Sound {
     private String path;
     private boolean heard = false;
     private URL resourceUrl;
+    private int volume;
 
 
     public Sound(String path, Frequency frequency, String name) throws UnsupportedAudioFileException, IOException, URISyntaxException {
 
-        //InputStream resourceUrl = Sound.class.getResourceAsStream(path);
-//        if (resourceUrl == null) {
-//            throw new FileNotFoundException("Resource file not found.");
-//        }
-
- //       this.file = new File (getClass().getResource(path).toExternalForm());
-        //this.file = new File();
-        //FileUtils.copyInputStreamToFile(resourceUrl, file);
         this.resourceUrl = Sound.class.getResource(path);
         this.path = path;
         this.name = name;
@@ -76,5 +69,13 @@ public class Sound {
 
     public boolean isHeard() {
         return heard;
+    }
+
+    public int getVolume() {
+        return volume;
+    }
+
+    public void setVolume(int volume) {
+        this.volume = volume;
     }
 }

@@ -5,12 +5,13 @@
 <?import javafx.scene.layout.Region?>
 <?import javafx.scene.layout.VBox?>
 
-
 <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/fxml" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.zoramarcinova.audiometry_v3.InstructionsController">
    <children>
       <Label text="Nasaďte si slúchadlá." />
-      <Label text="Pri teste Vám budú prehrávané rôzne zvuky. Keď nejaký z nich budete počuť, stlačte tlačidlo „počujem“." />
-      <Region prefHeight="56.0" prefWidth="600.0" />
-      <Button fx:id="startTestButton" mnemonicParsing="false" text="Spustiť test" onAction="#startTest"/>
+      <Region prefHeight="36.0" prefWidth="600.0" />
+      <Label text="Poznámka: Ak máte na slúchadlách reguláciu hlasitosti, nastavte ju na 100%." />
+      <Region prefHeight="38.0" prefWidth="600.0" />
+      <Button fx:id="startTestButton" mnemonicParsing="false" onAction="#continueInstruction" text="Pokračovať" />
    </children>
 </VBox>
+

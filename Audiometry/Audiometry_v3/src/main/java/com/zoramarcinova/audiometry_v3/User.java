@@ -9,7 +9,7 @@ public class User {
     private List<ResultEntry> results = new ArrayList<>();
     private String dateStarted;
 
-
+    private Playlist playlist;
 
 
     public User() {
@@ -47,5 +47,14 @@ public class User {
 
     public void setDateStarted(String dateStarted) {
         this.dateStarted = dateStarted;
+    }
+
+
+    public Playlist getPlaylist() {
+        return playlist;
+    }
+
+    public void setPlaylist(Playlist playlist) {
+        this.playlist = playlist;
     }
 }

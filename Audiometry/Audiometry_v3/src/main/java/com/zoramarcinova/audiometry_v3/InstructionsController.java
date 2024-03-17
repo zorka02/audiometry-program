@@ -26,44 +26,16 @@ public class InstructionsController {
     }
 
 
-    public void startTest(javafx.event.ActionEvent actionEvent) throws IOException, UnsupportedAudioFileException, LineUnavailableException, InterruptedException {
+    public void continueInstruction(javafx.event.ActionEvent actionEvent) throws IOException, UnsupportedAudioFileException, LineUnavailableException, InterruptedException {
 
         //System.out.println("Username: " + test.getUser().getUsername() + " Age: " + test.getUser().getAge());
 
-        FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("test-sequence.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("instructions2.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 670, 500);
         stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
-        TestSequenceController testSequenceController = fxmlLoader.getController();
-        testSequenceController.setTest(test);
-        testSequenceController.getTest().test();
+        Instructions2Controller controller = fxmlLoader.getController();
+        controller.setTest(test);
 
-        stage.setOnCloseRequest(event -> {
-            event.consume();
-            //test.getClip().close();
-
-            test.stopPlaying();
-            stage.close();
-        });
-
-        FXMLLoader fxmlLoader2 = new FXMLLoader(AudiometryApp.class.getResource("test-end.fxml"));
-        Scene scene2 = new Scene(fxmlLoader2.load(), 670, 500);
-        test.isTestFinished().addListener((v, oldValue, newValue) -> {
-
-
-                try {
-                    test.writeResults();
-                } catch (IOException e) {
-                    throw new RuntimeException(e);
-                }
-
-
-            Platform.runLater(() -> {
-                stage.setOnCloseRequest(null);
-                stage.setScene(scene2);
-                stage.show();
-            });
-
-        });
 
         stage.setScene(scene);
         stage.show();

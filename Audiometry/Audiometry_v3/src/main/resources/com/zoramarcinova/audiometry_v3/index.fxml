@@ -5,16 +5,25 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/fxml" fx:controller="com.zoramarcinova.audiometry_v3.IndexController">
+<VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/fxml" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.zoramarcinova.audiometry_v3.IndexController">
    <children>
-      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+      <HBox prefHeight="53.0" prefWidth="600.0">
          <children>
-            <Button id="indexTestButton" mnemonicParsing="false" onAction="#startTest" text="Spustiť test">
-               <font>
-                  <Font size="20.0" />
-               </font>
-            </Button>
+            <Button id="exitButton" mnemonicParsing="false" onAction="#exitApp" prefHeight="50.0" prefWidth="65.0" />
          </children>
       </HBox>
+      <VBox alignment="CENTER" prefHeight="360.0" prefWidth="600.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button id="indexTestButton" mnemonicParsing="false" onAction="#startTest" text="Spustiť test">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
    </children>
 </VBox>
