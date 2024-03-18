@@ -50,6 +50,7 @@ public class Instructions2Controller {
         test.isTestFinished().addListener((v, oldValue, newValue) -> {
 
 
+
             try {
                 test.writeResults();
             } catch (IOException e) {

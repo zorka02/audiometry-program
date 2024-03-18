@@ -1,0 +1,16 @@
+.vbox-blue {
+    -fx-background-color: #8AD5C8;
+
+}
+
+.button-index {
+
+    -fx-background-color: #FEFDEE;
+    -fx-border-width: 0;
+    -fx-font-family: 'Inter', sans-serif;
+    -fx-font-style: normal;
+    -fx-text-fill: #2EA099;
+    -fx-alignment: center;
+    -fx-padding: 20px 27px;
+
+}

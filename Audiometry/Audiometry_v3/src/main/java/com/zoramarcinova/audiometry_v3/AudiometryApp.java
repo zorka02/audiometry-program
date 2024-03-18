@@ -3,6 +3,7 @@ package com.zoramarcinova.audiometry_v3;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
+import javafx.scene.image.Image;
 import javafx.stage.Stage;
 
 import java.io.IOException;
@@ -37,7 +38,8 @@ public class AudiometryApp extends Application {
         IndexController indexController = fxmlLoader.getController();
 
         //indexController.setStage(stage);
-        stage.setTitle("Audiometry");
+        stage.getIcons().add(new Image(AudiometryApp.class.getResource("appicon.png").openStream()));
+        stage.setTitle("Audiometria");
         stage.setScene(scene);
         stage.show();
     }

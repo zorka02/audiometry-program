@@ -152,17 +152,20 @@ public class Test {
             if (currentRound == 1) {
                 soundList.remove(0);
             }
-
+            if (soundList.size() == 0) break;
 
             //System.out.println("ROUND " + currentRound);
             currentlyPlayingSoundIndex = 0;
             setSystemVolume(volumeLevels[currentVolumeIndex]);
-            if (!playSound()) return;
+            if (!playSound()) break;
             while(currentlyPlayingSoundIndex < soundList.size()){
 
                 currentlyPlayingSoundIndex += 1;
                 setSystemVolume(volumeLevels[currentVolumeIndex]);
-                if (isStopPlaying()) return;
+                if (isStopPlaying()) {
+                    testFinished.set(true);
+                    return;
+                }
                 if (!playSound()) {
                     break;
                 }
@@ -174,6 +177,7 @@ public class Test {
         }
         user.setPlaylist(this.playlist);
         testFinished.set(true);
+        //System.out.println("END OF THE TEST");
 
 
     }
@@ -260,16 +264,16 @@ public class Test {
         bufferedWriter2.write("\nZVUK,POSLEDNA ZACHYTENA HLASITOST,REAKCIA\n");
         for (Sound sound : playlist.getSoundtrackList()) {
             if(sound.isHeard()) {
-                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + ")," + sound.getVolume() + ",ano");
+                bufferedWriter2.write("\n" + sound.getPath() + "," + sound.getVolume() + ",ano");
             } else {
-                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + ")," + sound.getVolume() + ",nie");
+                bufferedWriter2.write("\n" + sound.getPath() + "," + sound.getVolume() + ",nie");
             }
         }
         for (Sound sound : playlist.getPauseList()) {
             if(sound.isHeard()) {
-                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + "), - ,ano");
+                bufferedWriter2.write("\n" + sound.getPath() + ", - ,ano");
             } else {
-                bufferedWriter2.write("\n" + sound.getName() + "(" + sound.getPath() + "), - ,nie");
+                bufferedWriter2.write("\n" + sound.getPath() + ", - ,nie");
             }
         }
         bufferedWriter2.close();
