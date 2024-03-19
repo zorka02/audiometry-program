@@ -90,7 +90,7 @@ public class Test {
 
         if (isStopPlaying()) return false;
         currentlyPlayingSound = soundList.get(currentlyPlayingSoundIndex);
-        //System.out.println(currentlyPlayingSound.getName());
+        //System.out.println(currentlyPlayingSound.getFilename());
         currentlyPlayingSound.setVolume(volumeLevels[currentVolumeIndex]);
         AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(currentlyPlayingSound.getFile());
         AudioFormat format = audioInputStream.getFormat();
@@ -261,19 +261,19 @@ public class Test {
         bufferedWriter2.write("\n\nMENO:," + user.getUsername());
         bufferedWriter2.write("\nVEK:," + user.getAge());
         bufferedWriter2.write("\nZACIATOK TESTU:," + user.getDateStarted());
-        bufferedWriter2.write("\nZVUK,POSLEDNA ZACHYTENA HLASITOST,REAKCIA\n");
+        bufferedWriter2.write("\n\nZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA");
         for (Sound sound : playlist.getSoundtrackList()) {
             if(sound.isHeard()) {
-                bufferedWriter2.write("\n" + sound.getPath() + "," + sound.getVolume() + ",ano");
+                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + "," + sound.getVolume() + ",ano");
             } else {
-                bufferedWriter2.write("\n" + sound.getPath() + "," + sound.getVolume() + ",nie");
+                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + "," + sound.getVolume() + ",nie");
             }
         }
         for (Sound sound : playlist.getPauseList()) {
             if(sound.isHeard()) {
-                bufferedWriter2.write("\n" + sound.getPath() + ", - ,ano");
+                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + ", - ,ano");
             } else {
-                bufferedWriter2.write("\n" + sound.getPath() + ", - ,nie");
+                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + ", - ,nie");
             }
         }
         bufferedWriter2.close();

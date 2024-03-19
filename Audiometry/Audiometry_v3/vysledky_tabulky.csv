@@ -1,0 +1,121 @@
+
+
+MENO:,Zorka
+VEK:,21
+ZACIATOK TESTU:,18-03-2024 17:20:59
+
+ZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA
+Vybracie telefonu,phone vibration 250 Hz,20,nie
+Hrom,Thunder_Rumble  80Hz,20,nie
+Vietor,wind2. 35-45Hz.wav,20,nie
+Pokladnica,Cash_Register 2.6kHz,20,nie
+Slon,elephant 550Hz,20,nie
+Jedenie,Sloppy_Eating 1.8Hz,20,nie
+Spievanie vtaka,bird-whistling-single-robin. 7,3 kHz.3kHz,20,nie
+Zutie zuvacky,Chewing gum 5kHz-6,5 kHz.wav,20,nie
+Zvuk cikad,Crickets_chirping. 8-8.5kHz,20,nie
+Pauza (1sekunda),pause1.wav, - ,nie
+Pauza (2sekundy),pause2.wav, - ,nie
+Pauza (3sekundy),pause3.wav, - ,nie
+Pauza (4sekundy),pause4.wav, - ,nie
+Pauza (5sekund),pause5.wav, - ,nie
+
+MENO:,z
+VEK:,1
+ZACIATOK TESTU:,18-03-2024 17:25:33
+
+ZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA
+Vybracie telefonu,phone vibration 250 Hz,0,nie
+Hrom,Thunder_Rumble  80Hz,20,ano
+Vietor,wind2. 35-45Hz.wav,0,nie
+Pokladnica,Cash_Register 2.6kHz,0,nie
+Slon,elephant 550Hz,0,nie
+Jedenie,Sloppy_Eating 1.8Hz,0,nie
+Spievanie vtaka,bird-whistling-single-robin. 7,3 kHz.3kHz,0,nie
+Zutie zuvacky,Chewing gum 5kHz-6,5 kHz.wav,0,nie
+Zvuk cikad,Crickets_chirping. 8-8.5kHz,20,ano
+Pauza (1sekunda),pause1.wav, - ,nie
+Pauza (2sekundy),pause2.wav, - ,nie
+Pauza (3sekundy),pause3.wav, - ,nie
+Pauza (4sekundy),pause4.wav, - ,nie
+Pauza (5sekund),pause5.wav, - ,nie
+
+MENO:,z
+VEK:,21
+ZACIATOK TESTU:,18-03-2024 17:56:28
+
+ZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA
+Vybracie telefonu,phone vibration 250 Hz,0,nie
+Hrom,Thunder_Rumble  80Hz,0,nie
+Vietor,wind2. 35-45Hz.wav,0,nie
+Pokladnica,Cash_Register 2.6kHz,0,nie
+Slon,elephant 550Hz,0,nie
+Jedenie,Sloppy_Eating 1.8Hz,20,nie
+Spievanie vtaka,bird-whistling-single-robin. 7,3 kHz.3kHz,20,nie
+Zutie zuvacky,Chewing gum 5kHz-6,5 kHz.wav,0,nie
+Zvuk cikad,Crickets_chirping. 8-8.5kHz,0,nie
+Pauza (1sekunda),pause1.wav, - ,nie
+Pauza (2sekundy),pause2.wav, - ,nie
+Pauza (3sekundy),pause3.wav, - ,nie
+Pauza (4sekundy),pause4.wav, - ,nie
+Pauza (5sekund),pause5.wav, - ,nie
+
+MENO:,z
+VEK:,21
+ZACIATOK TESTU:,18-03-2024 17:58:57
+
+ZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA
+Vybracie telefonu,phone vibration 250 Hz,20,ano
+Hrom,Thunder_Rumble  80Hz,0,nie
+Vietor,wind2. 35-45Hz.wav,0,nie
+Pokladnica,Cash_Register 2.6kHz,0,nie
+Slon,elephant 550Hz,0,nie
+Jedenie,Sloppy_Eating 1.8Hz,0,nie
+Spievanie vtaka,bird-whistling-single-robin. 7,3 kHz.3kHz,0,nie
+Zutie zuvacky,Chewing gum 5kHz-6,5 kHz.wav,0,nie
+Zvuk cikad,Crickets_chirping. 8-8.5kHz,20,ano
+Pauza (1sekunda),pause1.wav, - ,nie
+Pauza (2sekundy),pause2.wav, - ,nie
+Pauza (3sekundy),pause3.wav, - ,nie
+Pauza (4sekundy),pause4.wav, - ,nie
+Pauza (5sekund),pause5.wav, - ,nie
+
+MENO:,z
+VEK:,21
+ZACIATOK TESTU:,18-03-2024 17:59:48
+
+ZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA
+Vybracie telefonu,phone vibration 250 Hz,20,ano
+Hrom,Thunder_Rumble  80Hz,20,ano
+Vietor,wind2. 35-45Hz.wav,20,ano
+Pokladnica,Cash_Register 2.6kHz,20,ano
+Slon,elephant 550Hz,20,ano
+Jedenie,Sloppy_Eating 1.8Hz,20,nie
+Spievanie vtaka,bird-whistling-single-robin. 7,3 kHz.3kHz,20,ano
+Zutie zuvacky,Chewing gum 5kHz-6,5 kHz.wav,20,ano
+Zvuk cikad,Crickets_chirping. 8-8.5kHz,20,ano
+Pauza (1sekunda),pause1.wav, - ,nie
+Pauza (2sekundy),pause2.wav, - ,ano
+Pauza (3sekundy),pause3.wav, - ,nie
+Pauza (4sekundy),pause4.wav, - ,nie
+Pauza (5sekund),pause5.wav, - ,ano
+
+MENO:,z
+VEK:,21
+ZACIATOK TESTU:,18-03-2024 18:07:41
+
+ZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA
+Vybracie telefonu,phone vibration 250 Hz,20,nie
+Hrom,Thunder_Rumble  80Hz,20,nie
+Vietor,wind2. 35-45Hz.wav,20,nie
+Pokladnica,Cash_Register 2.6kHz,20,nie
+Slon,elephant 550Hz,20,nie
+Jedenie,Sloppy_Eating 1.8Hz,20,nie
+Spievanie vtaka,bird-whistling-single-robin. 7,3 kHz.3kHz,20,nie
+Zutie zuvacky,Chewing gum 5kHz-6,5 kHz.wav,20,nie
+Zvuk cikad,Crickets_chirping. 8-8.5kHz,20,nie
+Pauza (1sekunda),pause1.wav, - ,nie
+Pauza (2sekundy),pause2.wav, - ,nie
+Pauza (3sekundy),pause3.wav, - ,nie
+Pauza (4sekundy),pause4.wav, - ,ano
+Pauza (5sekund),pause5.wav, - ,nie

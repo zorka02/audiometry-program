@@ -39,7 +39,7 @@ public class IndexController {
 
         Properties properties = new Properties();
 
-        try (FileInputStream fileInputStream = new FileInputStream("./config")) {
+        try (FileInputStream fileInputStream = new FileInputStream("./zvukove_urovne.config")) {
             properties.load(fileInputStream);
 
         } catch (IOException e) {

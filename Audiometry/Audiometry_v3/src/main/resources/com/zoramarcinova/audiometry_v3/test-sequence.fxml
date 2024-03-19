@@ -18,7 +18,7 @@
       <Region prefHeight="21.0" prefWidth="600.0" />
       <Label style="-fx-text-fill: #2EA099; -fx-font-size: 20px; -fx-font-weight: 700;" text="Keď budete počuť hocijaký zvuk, stlačte tlačidlo nižšie." />
       <Region prefHeight="49.0" prefWidth="600.0" />
-      <Button fx:id="heardButton" mnemonicParsing="false" onAction="#pressHeardButton" style="-fx-cursor: hand; -fx-background-color: #2EA099; -fx-text-fill: #FEFDEE; -fx-border-width: 0; -fx-font-weight: 700; -fx-font-size: 40px;" text="Počujem">
+      <Button fx:id="heardButton" mnemonicParsing="false" onAction="#pressHeardButton" styleClass="button--test" stylesheets="@styles.css" text="Počujem">
          <font>
             <Font size="30.0" />
          </font>

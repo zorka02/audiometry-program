@@ -25,7 +25,7 @@
          <children>
             <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <Button id="indexTestButton" contentDisplay="CENTER" mnemonicParsing="false" onAction="#startTest" style="-fx-background-color: #FEFDEE; -fx-border-width: 0; -fx-font-family: 'Inter'; -fx-font-style: normal; -fx-text-fill: #2EA099; -fx-alignment: center; -fx-label-padding: 10px; -fx-font-size: 30px; -fx-cursor: hand;" text="Spustiť test">
+                  <Button id="indexTestButton" contentDisplay="CENTER" mnemonicParsing="false" onAction="#startTest" style="-fx-background-color: #FEFDEE; -fx-border-width: 0; -fx-font-family: 'Inter'; -fx-font-style: normal; -fx-text-fill: #2EA099; -fx-alignment: center; -fx-label-padding: 10px; -fx-font-size: 30px; -fx-cursor: hand;" stylesheets="@styles.css" text="Spustiť test">
                      <font>
                         <Font size="26.0" />
                      </font>

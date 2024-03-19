@@ -21,6 +21,7 @@ public class Sound {
     private boolean heard = false;
     private URL resourceUrl;
     private int volume;
+    private String filename;
 
 
     public Sound(String path, Frequency frequency, String name) throws UnsupportedAudioFileException, IOException, URISyntaxException {
@@ -29,6 +30,7 @@ public class Sound {
         this.path = path;
         this.name = name;
         //this.audioInputStream = AudioSystem.getAudioInputStream(file);
+        this.filename = path.substring(path.lastIndexOf('/') + 1);
 
         this.frequency = frequency;
 
@@ -77,5 +79,9 @@ public class Sound {
 
     public void setVolume(int volume) {
         this.volume = volume;
+    }
+
+    public String getFilename() {
+        return filename;
     }
 }
