@@ -10,7 +10,13 @@ import javafx.stage.Stage;
 
 import javax.sound.sampled.LineUnavailableException;
 import javax.sound.sampled.UnsupportedAudioFileException;
+import java.io.File;
 import java.io.IOException;
+import java.nio.channels.FileChannel;
+import java.nio.channels.FileLock;
+import java.nio.channels.OverlappingFileLockException;
+import java.nio.file.FileSystemException;
+import java.nio.file.StandardOpenOption;
 
 public class Instructions2Controller {
 
@@ -30,6 +36,27 @@ public class Instructions2Controller {
 
         //System.out.println("Username: " + test.getUser().getUsername() + " Age: " + test.getUser().getAge());
 
+        File file = new File("vysledky_tabulky.csv");
+        try (FileChannel channel = FileChannel.open(file.toPath(), StandardOpenOption.WRITE);
+             FileLock lock = channel.tryLock()) {
+            if (lock != null) {
+                System.out.println("File not used.");
+                lock.release();
+            }
+//            else {
+//                System.out.println("File used.");
+//                return;
+//            }
+        } catch (FileSystemException e) {
+            // File is already locked
+            System.out.println("Exception");
+            return;
+        } catch (IOException e) {
+            e.printStackTrace();
+            return;
+        }
+
+
         FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("test-sequence.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 670, 500);
         stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
@@ -47,8 +74,8 @@ public class Instructions2Controller {
 
         FXMLLoader fxmlLoader2 = new FXMLLoader(AudiometryApp.class.getResource("test-end.fxml"));
         Scene scene2 = new Scene(fxmlLoader2.load(), 670, 500);
-        test.isTestFinished().addListener((v, oldValue, newValue) -> {
 
+        test.isTestFinished().addListener((v, oldValue, newValue) -> {
 
 
             try {

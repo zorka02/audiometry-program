@@ -178,8 +178,6 @@ public class Test {
         user.setPlaylist(this.playlist);
         testFinished.set(true);
         //System.out.println("END OF THE TEST");
-
-
     }
 
     public User getUser() {
@@ -234,7 +232,6 @@ public class Test {
 //        }
 
 
-
         FileWriter fileWriter = new FileWriter("./vysledky_priebeh_testu.txt", true);
         BufferedWriter bufferedWriter = new BufferedWriter(fileWriter);
 
@@ -255,27 +252,74 @@ public class Test {
         bufferedWriter.write("\n_______________________________________");
         bufferedWriter.close();
 
-        FileWriter fileWriter2 = new FileWriter("./vysledky_tabulky.csv", true);
+
+        File fileCSV = new File("./vysledky_tabulky.csv");
+        //boolean fileExists = fileCSV.exists();
+
+        FileWriter fileWriter2 = new FileWriter(fileCSV, true);
         BufferedWriter bufferedWriter2 = new BufferedWriter(fileWriter2);
 
-        bufferedWriter2.write("\n\nMENO:," + user.getUsername());
-        bufferedWriter2.write("\nVEK:," + user.getAge());
-        bufferedWriter2.write("\nZACIATOK TESTU:," + user.getDateStarted());
-        bufferedWriter2.write("\n\nZVUK,SUBOR,POSLEDNA HLASITOST PREHRAVANIA,REAKCIA");
-        for (Sound sound : playlist.getSoundtrackList()) {
-            if(sound.isHeard()) {
-                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + "," + sound.getVolume() + ",ano");
-            } else {
-                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + "," + sound.getVolume() + ",nie");
-            }
+        if (fileCSV.length() == 0) {
+            bufferedWriter2.write("MENO;VEK;ZACIATOK TESTOVANIA;ZACIATOK PREHRATIA NAHRAVKY;CAS PRVEHO ROZPOZNANIA;NAHRAVKA;SUBOR;POSLEDNA HLASITOST PREHRAVANIA;REAKCIA;POCET REAKCII;TYP");
         }
-        for (Sound sound : playlist.getPauseList()) {
-            if(sound.isHeard()) {
-                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + ", - ,ano");
+
+
+        for (ResultEntry entry : user.getResults()) {
+            if (entry.getClicks().size() != 0) {
+                if (entry.getSoundFilename().contains("pause")) {
+                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";" + entry.getClicks().get(0) + ";" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";ano;" + entry.getClicks().size() + ";pauza");
+                } else {
+                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";" + entry.getClicks().get(0) + ";" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";ano;" + entry.getClicks().size() + ";zvuk");
+                }
+
             } else {
-                bufferedWriter2.write("\n" + sound.getName() + ","  + sound.getFilename() + ", - ,nie");
+                if (entry.getSoundFilename().contains("pause")) {
+                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";-;" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";nie;0;pauza");
+                } else {
+                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";-;" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";nie;0;zvuk");
+                }
+
             }
+
         }
+
+//        for (Sound sound : this.playlist.getSoundtrackList()) {
+//
+//            ResultEntry writeEntry = null;
+//
+//            for (ResultEntry entry : user.getResults()) {
+//                if (sound.getName().equals(entry.getSoundName())) {
+//                    writeEntry = entry;
+//                }
+//            }
+//            if (writeEntry.getClicks().size() != 0) {
+//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + writeEntry.getTimeStarted() + ";" + writeEntry.getClicks().get(0) + ";" + writeEntry.getSoundName() + ";" + writeEntry.getSoundFilename() + ";" + writeEntry.getVolume() + ";ano;" + writeEntry.getClicks().size() + ";zvuk");
+//            } else {
+//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + writeEntry.getTimeStarted() + ";-;" + writeEntry.getSoundName() + ";" + writeEntry.getSoundFilename() + ";" + writeEntry.getVolume() + ";nie;0;zvuk");
+//            }
+//        }
+//
+//        for (Sound pause : this.playlist.getPauseList()) {
+//            ResultEntry writeEntry = null;
+//
+//            for (ResultEntry entry : user.getResults()) {
+//                if (pause.getName().equals(entry.getSoundName()) && entry.getClicks().size() != 0) {
+//                    writeEntry = entry;
+//                    break;
+//                }
+//
+//            }
+//
+//            if (writeEntry == null) {
+//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";-;-;" + pause.getName() + ";" + pause.getFilename() + ";-;nie;-;pauza");
+//            } else {
+//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";-;-;" + writeEntry.getSoundName() + ";" + writeEntry.getSoundFilename() + ";-;ano;-;pauza");
+//            }
+//
+//
+//        }
+
+
         bufferedWriter2.close();
 
 

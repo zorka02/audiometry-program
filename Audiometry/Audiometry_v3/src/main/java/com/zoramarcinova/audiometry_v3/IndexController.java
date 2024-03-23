@@ -4,6 +4,7 @@ import com.zoramarcinova.audiometry_v3.AudiometryApp;
 import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.fxml.Initializable;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
@@ -15,9 +16,11 @@ import java.awt.event.ActionEvent;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.net.URISyntaxException;
+import java.net.URL;
 import java.util.Properties;
+import java.util.ResourceBundle;
 
-public class IndexController {
+public class IndexController implements Initializable {
 
 
     private Stage stage;
@@ -27,6 +30,11 @@ public class IndexController {
 //    public void setStage(Stage stage) {
 //        this.stage = stage;
 //    }
+
+    @FXML
+    private Button exitButton;
+
+
 
     public void exitApp(javafx.event.ActionEvent actionEvent) throws IOException {
         Platform.exit();
@@ -68,5 +76,10 @@ public class IndexController {
         stage.show();
 
 
+    }
+
+    @Override
+    public void initialize(URL url, ResourceBundle resourceBundle) {
+        //exitButton.setFocusTraversalKeysEnabled(false);
     }
 }

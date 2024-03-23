@@ -61,4 +61,8 @@ public class ResultEntry {
     public void setSoundPath(String soundPath) {
         this.soundPath = soundPath;
     }
+
+    public String getSoundFilename() {
+            return this.soundPath.substring(soundPath.lastIndexOf('/') + 1);
+    }
 }

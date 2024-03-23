@@ -35,7 +35,7 @@ public class TestNameController {
 //            float[] levels = {20, 30, 50};
 //            test = new Test(1,5, levels);
 
-            test.getUser().setUsername(nameTextField.getText());
+            test.getUser().setUsername(nameTextField.getText().trim());
             test.getUser().setAge(Integer.parseInt(ageTextField.getText()));
 
             FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("instructions.fxml"));

@@ -24,6 +24,7 @@ public class Sound {
     private String filename;
 
 
+
     public Sound(String path, Frequency frequency, String name) throws UnsupportedAudioFileException, IOException, URISyntaxException {
 
         this.resourceUrl = Sound.class.getResource(path);
