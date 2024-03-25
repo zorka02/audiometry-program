@@ -37,25 +37,28 @@ public class Instructions2Controller {
         //System.out.println("Username: " + test.getUser().getUsername() + " Age: " + test.getUser().getAge());
 
         File file = new File("vysledky_tabulky.csv");
-        try (FileChannel channel = FileChannel.open(file.toPath(), StandardOpenOption.WRITE);
-             FileLock lock = channel.tryLock()) {
-            if (lock != null) {
-                //System.out.println("File not used.");
-                lock.release();
-            }
-            else {
-                System.out.println("File used.");
+        if (file.exists()) {
+            try (FileChannel channel = FileChannel.open(file.toPath(), StandardOpenOption.WRITE);
+                 FileLock lock = channel.tryLock()) {
+                if (lock != null) {
+                    //System.out.println("File not used.");
+                    lock.release();
+                }
+                else {
+                    System.out.println("File used.");
+                    return;
+                }
+            } catch (FileSystemException e) {
+                // File is already locked
+                //System.out.println("Exception");
+                AlertBox.display("vysledky_tabulky.csv");
+                return;
+            } catch (IOException e) {
+                e.printStackTrace();
                 return;
             }
-        } catch (FileSystemException e) {
-            // File is already locked
-            //System.out.println("Exception");
-            AlertBox.display("vysledky_tabulky.csv");
-            return;
-        } catch (IOException e) {
-            e.printStackTrace();
-            return;
         }
+
 
 
 //        File file2 = new File("vysledky_priebeh_testu.txt");
