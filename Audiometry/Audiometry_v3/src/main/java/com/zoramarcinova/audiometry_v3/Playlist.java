@@ -14,17 +14,17 @@ public class Playlist {
 
     public Playlist() throws UnsupportedAudioFileException, IOException, URISyntaxException {
 
-        this.soundtrackList.add(new Sound("sounds/nizke/phone vibration 250 Hz", Frequency.LOW, "Vybracie telefonu"));
-        this.soundtrackList.add(new Sound("sounds/nizke/Thunder_Rumble  80Hz", Frequency.LOW, "Hrom"));
-        this.soundtrackList.add(new Sound("sounds/nizke/wind2. 35-45Hz.wav", Frequency.LOW, "Vietor"));
+        this.soundtrackList.add(new Sound("sounds/nizke/phone_vibration_250_Hz_rms 1.wav", Frequency.LOW, "Vybracie telefonu"));
+        this.soundtrackList.add(new Sound("sounds/nizke/Thunder_Rumble  80Hz_rms 1.wav", Frequency.LOW, "Hrom"));
+        this.soundtrackList.add(new Sound("sounds/nizke/wind2__35-45Hz_rms 1.wav", Frequency.LOW, "Vietor"));
 
-        this.soundtrackList.add(new Sound("sounds/stredne/Cash_Register 2.6kHz", Frequency.MEDIUM, "Pokladnica"));
-        this.soundtrackList.add(new Sound("sounds/stredne/elephant 550Hz", Frequency.MEDIUM,"Slon"));
-        this.soundtrackList.add(new Sound("sounds/stredne/Sloppy_Eating 1.8Hz", Frequency.MEDIUM, "Jedenie"));
+        this.soundtrackList.add(new Sound("sounds/stredne/Cash_Register_2_rms 1.wav", Frequency.MEDIUM, "Pokladnica"));
+        this.soundtrackList.add(new Sound("sounds/stredne/elephant_550Hz_rms 1.wav", Frequency.MEDIUM,"Slon"));
+        this.soundtrackList.add(new Sound("sounds/stredne/Sloppy_Eating 1_rms 1.wav", Frequency.MEDIUM, "Jedenie"));
 
-        this.soundtrackList.add(new Sound("sounds/vysoke/bird-whistling-single-robin. 7,3 kHz.3kHz", Frequency.HIGH, "Spievanie vtaka"));
-        this.soundtrackList.add(new Sound("sounds/vysoke/Chewing gum 5kHz-6,5 kHz.wav", Frequency.HIGH, "Zutie zuvacky"));
-        this.soundtrackList.add(new Sound("sounds/vysoke/Crickets_chirping. 8-8.5kHz", Frequency.HIGH, "Zvuk cikad"));
+        this.soundtrackList.add(new Sound("sounds/vysoke/bird-whistling-single-robin__7_3_kHz_rms 1.wav", Frequency.HIGH, "Spievanie vtaka"));
+        this.soundtrackList.add(new Sound("sounds/vysoke/Chewing gum 5kHz-6,5 kHz_rms 1.wav", Frequency.HIGH, "Zutie zuvacky"));
+        this.soundtrackList.add(new Sound("sounds/vysoke/Crickets_chirping. 8-8_rms 1.wav", Frequency.HIGH, "Zvuk cikad"));
 
 
         this.pauseList.add(new Sound("pauses/pause1.wav", Frequency.LOW, "Pauza (1sekunda)"));

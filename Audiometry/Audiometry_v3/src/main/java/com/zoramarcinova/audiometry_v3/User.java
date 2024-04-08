@@ -4,10 +4,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class User {
-    private String username;
+    private String name;
+    private String surname;
+
     private int age;
     private List<ResultEntry> results = new ArrayList<>();
     private String dateStarted;
+    private String timeStarted;
 
     private Playlist playlist;
 
@@ -17,12 +20,12 @@ public class User {
     }
 
 
-    public String getUsername() {
-        return username;
+    public String getName() {
+        return name;
     }
 
-    public void setUsername(String username) {
-        this.username = username;
+    public void setName(String name) {
+        this.name = name;
     }
 
     public int getAge() {
@@ -56,5 +59,21 @@ public class User {
 
     public void setPlaylist(Playlist playlist) {
         this.playlist = playlist;
+    }
+
+    public String getSurname() {
+        return surname;
+    }
+
+    public void setSurname(String surname) {
+        this.surname = surname;
+    }
+
+    public String getTimeStarted() {
+        return timeStarted;
+    }
+
+    public void setTimeStarted(String timeStarted) {
+        this.timeStarted = timeStarted;
     }
 }

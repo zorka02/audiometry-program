@@ -17,14 +17,21 @@
                   <Font size="16.0" />
                </font>
             </Label>
-            <TextField fx:id="nameTextField" promptText="Meno Priezvisko" />
-            <Region prefHeight="28.0" prefWidth="200.0" />
+            <TextField fx:id="nameTextField" promptText="Meno" />
+            <Region prefHeight="11.0" prefWidth="201.0" />
+            <Label prefHeight="25.0" prefWidth="201.0" style="-fx-text-fill: #FEFDEE; -fx-font-weight: bold;" text="Zadajte priezvisko:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="surnameTextField" promptText="Priezvisko" />
+            <Region prefHeight="23.0" prefWidth="201.0" />
             <Label layoutX="10.0" layoutY="153.0" prefHeight="25.0" prefWidth="159.0" style="-fx-text-fill: #FEFDEE; -fx-font-weight: bold;" text="Zadajte vek:">
                <font>
                   <Font size="16.0" />
                </font>
             </Label>
-            <TextField fx:id="ageTextField" />
+            <TextField fx:id="ageTextField" promptText="Číslo" />
             <Region prefHeight="19.0" prefWidth="201.0" />
             <HBox alignment="CENTER" prefHeight="27.0" prefWidth="201.0">
                <children>

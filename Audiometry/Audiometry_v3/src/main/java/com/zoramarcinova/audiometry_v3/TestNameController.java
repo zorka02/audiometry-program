@@ -9,7 +9,6 @@ import javafx.stage.Stage;
 
 import javax.sound.sampled.LineUnavailableException;
 import javax.sound.sampled.UnsupportedAudioFileException;
-import java.awt.*;
 import java.io.IOException;
 
 public class TestNameController {
@@ -17,6 +16,8 @@ public class TestNameController {
     private Test test;
     @FXML
     private TextField nameTextField;
+    @FXML
+    private TextField surnameTextField;
     @FXML
     private TextField ageTextField;
     private Stage stage;
@@ -31,11 +32,12 @@ public class TestNameController {
     }
 
     public void startTest(javafx.event.ActionEvent actionEvent) throws IOException, UnsupportedAudioFileException, LineUnavailableException {
-        if (nameTextField.getText() != null && ageTextField.getText() != null && isInteger(ageTextField.getText())){
+        if (nameTextField.getText() != null && surnameTextField.getText() != null && ageTextField.getText() != null && isInteger(ageTextField.getText())){
 //            float[] levels = {20, 30, 50};
 //            test = new Test(1,5, levels);
 
-            test.getUser().setUsername(nameTextField.getText().trim());
+            test.getUser().setName(nameTextField.getText().trim());
+            test.getUser().setSurname(surnameTextField.getText().trim());
             test.getUser().setAge(Integer.parseInt(ageTextField.getText()));
 
             FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("instructions.fxml"));
@@ -46,7 +48,6 @@ public class TestNameController {
 
             stage.setScene(scene);
             stage.show();
-
 
         }
 

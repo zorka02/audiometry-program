@@ -29,7 +29,7 @@ public class Test {
     private int upperBound;
     private int lowerBound;
     private DateTimeFormatter timeFormatter = DateTimeFormatter.ofPattern("HH:mm:ss");
-    private DateTimeFormatter startTimeFormatter = DateTimeFormatter.ofPattern("dd-MM-yyyy HH:mm:ss");
+    private DateTimeFormatter dateFormatter = DateTimeFormatter.ofPattern("dd-MM-yyyy");
     private User user;
     private int currentVolumeIndex = 0;
     private int[] volumeLevels;
@@ -91,8 +91,10 @@ public class Test {
         if (isStopPlaying()) return false;
         currentlyPlayingSound = soundList.get(currentlyPlayingSoundIndex);
         //System.out.println(currentlyPlayingSound.getFilename());
+        //System.out.println(playlist.getSoundtrackList().get(7).getName());
         currentlyPlayingSound.setVolume(volumeLevels[currentVolumeIndex]);
         AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(currentlyPlayingSound.getFile());
+        //AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(playlist.getSoundtrackList().get(7).getFile());
         AudioFormat format = audioInputStream.getFormat();
         clip.open(audioInputStream);
 
@@ -142,7 +144,8 @@ public class Test {
             throw new RuntimeException("Error: No sounds to play.");
         }
         LocalDateTime currentTime = LocalDateTime.now();
-        user.setDateStarted(currentTime.format(startTimeFormatter));
+        user.setDateStarted(currentTime.format(dateFormatter));
+        user.setTimeStarted(currentTime.format(timeFormatter));
 
         int currentRound = 1;
         currentVolumeIndex = 0;
@@ -238,9 +241,11 @@ public class Test {
         bufferedWriter.write("_______________________________________");
 
 
-        bufferedWriter.write("\nMENO: " + user.getUsername());
+        bufferedWriter.write("\nMENO: " + user.getName());
+        bufferedWriter.write("\nPRIEZVISKO: " + user.getSurname());
         bufferedWriter.write("\nVEK: " + user.getAge());
-        bufferedWriter.write("\nZACIATOK TESTU: " + user.getDateStarted());
+        bufferedWriter.write("\nZACIATOK TESTU - DEN: " + user.getDateStarted());
+        bufferedWriter.write("\nZACIATOK TESTU - CAS: " + user.getTimeStarted());
         bufferedWriter.write("\nVYSLEDKY:");
         for (ResultEntry entry : user.getResults()) {
             bufferedWriter.write("\nZvuk: " + entry.getSoundName() + "(" + entry.getSoundPath() + "), Dlzka: " + entry.getDuration() + ", Cas zaciatku prehratia: " + entry.getTimeStarted() + ", Hlasitost: " + entry.getVolume());
@@ -260,64 +265,28 @@ public class Test {
         BufferedWriter bufferedWriter2 = new BufferedWriter(fileWriter2);
 
         if (fileCSV.length() == 0) {
-            bufferedWriter2.write("MENO;VEK;ZACIATOK TESTOVANIA;ZACIATOK PREHRATIA NAHRAVKY;CAS PRVEHO ROZPOZNANIA;NAHRAVKA;SUBOR;POSLEDNA HLASITOST PREHRAVANIA;REAKCIA;POCET REAKCII;TYP");
+            bufferedWriter2.write("MENO;PRIEZVISKO;VEK;ZACIATOK TESTOVANIA - DEN;ZACIATOK TESTOVANIA - CAS;ZACIATOK PREHRATIA NAHRAVKY;CAS PRVEHO ROZPOZNANIA;NAHRAVKA;SUBOR;POSLEDNA HLASITOST PREHRAVANIA;REAKCIA;POCET REAKCII;TYP");
         }
 
 
         for (ResultEntry entry : user.getResults()) {
             if (entry.getClicks().size() != 0) {
                 if (entry.getSoundFilename().contains("pause")) {
-                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";" + entry.getClicks().get(0) + ";" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";ano;" + entry.getClicks().size() + ";pauza");
+                    bufferedWriter2.write("\n" + user.getName() + ";" + user.getSurname() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + user.getTimeStarted() + ";" + entry.getTimeStarted() + ";" + entry.getClicks().get(0) + ";" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";ano;" + entry.getClicks().size() + ";pauza");
                 } else {
-                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";" + entry.getClicks().get(0) + ";" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";ano;" + entry.getClicks().size() + ";zvuk");
+                    bufferedWriter2.write("\n" + user.getName() + ";" + user.getSurname() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + user.getTimeStarted() + ";" + entry.getTimeStarted() + ";" + entry.getClicks().get(0) + ";" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";ano;" + entry.getClicks().size() + ";zvuk");
                 }
 
             } else {
                 if (entry.getSoundFilename().contains("pause")) {
-                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";-;" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";nie;0;pauza");
+                    bufferedWriter2.write("\n" + user.getName() + ";" + user.getSurname() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + user.getTimeStarted() + ";" + entry.getTimeStarted() + ";-;" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";nie;0;pauza");
                 } else {
-                    bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + entry.getTimeStarted() + ";-;" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";nie;0;zvuk");
+                    bufferedWriter2.write("\n" + user.getName() + ";" + user.getSurname() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + user.getTimeStarted() + ";" + entry.getTimeStarted() + ";-;" + entry.getSoundName() + ";" + entry.getSoundFilename() + ";" + entry.getVolume() + ";nie;0;zvuk");
                 }
 
             }
 
         }
-
-//        for (Sound sound : this.playlist.getSoundtrackList()) {
-//
-//            ResultEntry writeEntry = null;
-//
-//            for (ResultEntry entry : user.getResults()) {
-//                if (sound.getName().equals(entry.getSoundName())) {
-//                    writeEntry = entry;
-//                }
-//            }
-//            if (writeEntry.getClicks().size() != 0) {
-//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + writeEntry.getTimeStarted() + ";" + writeEntry.getClicks().get(0) + ";" + writeEntry.getSoundName() + ";" + writeEntry.getSoundFilename() + ";" + writeEntry.getVolume() + ";ano;" + writeEntry.getClicks().size() + ";zvuk");
-//            } else {
-//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";" + writeEntry.getTimeStarted() + ";-;" + writeEntry.getSoundName() + ";" + writeEntry.getSoundFilename() + ";" + writeEntry.getVolume() + ";nie;0;zvuk");
-//            }
-//        }
-//
-//        for (Sound pause : this.playlist.getPauseList()) {
-//            ResultEntry writeEntry = null;
-//
-//            for (ResultEntry entry : user.getResults()) {
-//                if (pause.getName().equals(entry.getSoundName()) && entry.getClicks().size() != 0) {
-//                    writeEntry = entry;
-//                    break;
-//                }
-//
-//            }
-//
-//            if (writeEntry == null) {
-//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";-;-;" + pause.getName() + ";" + pause.getFilename() + ";-;nie;-;pauza");
-//            } else {
-//                bufferedWriter2.write("\n" + user.getUsername() + ";" + user.getAge() + ";" + user.getDateStarted() + ";-;-;" + writeEntry.getSoundName() + ";" + writeEntry.getSoundFilename() + ";-;ano;-;pauza");
-//            }
-//
-//
-//        }
 
 
         bufferedWriter2.close();
