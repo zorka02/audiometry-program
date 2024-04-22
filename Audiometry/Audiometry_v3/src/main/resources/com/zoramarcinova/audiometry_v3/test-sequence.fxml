@@ -16,7 +16,7 @@
          </image>
       </ImageView>
       <Region prefHeight="21.0" prefWidth="600.0" />
-      <Label style="-fx-text-fill: #2EA099; -fx-font-size: 20px; -fx-font-weight: 700;" text="Keď budete počuť hocijaký zvuk, stlačte tlačidlo nižšie." />
+      <Label style="-fx-text-fill: #2EA099; -fx-font-size: 20px; -fx-font-weight: 700;" text="Keď budete počuť hocijaký zvuk, kliknite na tlačidlo nižšie." />
       <Region prefHeight="49.0" prefWidth="600.0" />
       <Button fx:id="heardButton" mnemonicParsing="false" onAction="#pressHeardButton" styleClass="button--test" stylesheets="@styles.css" text="Počujem">
          <font>

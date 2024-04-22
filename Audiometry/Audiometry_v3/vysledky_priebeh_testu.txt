@@ -1,0 +1,82 @@
+_______________________________________
+MENO: Zora Mária
+PRIEZVISKO: Marcinová
+VEK: 22
+ZACIATOK TESTU - DEN: 08-04-2024
+ZACIATOK TESTU - CAS: 19:48:16
+VYSLEDKY:
+Zvuk: Zvuk cikad(sounds/vysoke/Crickets_chirping. 8-8_rms 1.wav), Dlzka: 8.926063, Cas zaciatku prehratia: 19:48:17, Hlasitost: 5.0
+  Klik: 19:48:18
+Zvuk: Pauza (2sekundy)(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 19:48:26, Hlasitost: 5.0
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1_rms 1.wav), Dlzka: 4.906958, Cas zaciatku prehratia: 19:48:28, Hlasitost: 5.0
+  Klik: 19:48:30
+Zvuk: Pauza (1sekunda)(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 19:48:34, Hlasitost: 5.0
+Zvuk: Spievanie vtaka(sounds/vysoke/bird-whistling-single-robin__7_3_kHz_rms 1.wav), Dlzka: 6.424603, Cas zaciatku prehratia: 19:48:35, Hlasitost: 5.0
+  Klik: 19:48:36
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 19:48:42, Hlasitost: 5.0
+Zvuk: Slon(sounds/stredne/elephant_550Hz_rms 1.wav), Dlzka: 5.6158957, Cas zaciatku prehratia: 19:48:48, Hlasitost: 5.0
+  Klik: 19:48:49
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 19:48:54, Hlasitost: 5.0
+Zvuk: Pokladnica(sounds/stredne/Cash_Register_2_rms 1.wav), Dlzka: 5.6458125, Cas zaciatku prehratia: 19:48:59, Hlasitost: 5.0
+  Klik: 19:49:01
+Zvuk: Pauza (1sekunda)(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 19:49:05, Hlasitost: 5.0
+Zvuk: Zutie zuvacky(sounds/vysoke/Chewing gum 5kHz-6,5 kHz_rms 1.wav), Dlzka: 9.184, Cas zaciatku prehratia: 19:49:07, Hlasitost: 5.0
+  Klik: 19:49:08
+Zvuk: Pauza (3sekundy)(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 19:49:17, Hlasitost: 5.0
+Zvuk: Vietor(sounds/nizke/wind2__35-45Hz_rms 1.wav), Dlzka: 6.22725, Cas zaciatku prehratia: 19:49:20, Hlasitost: 5.0
+  Klik: 19:49:23
+Zvuk: Pauza (4sekundy)(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 19:49:27, Hlasitost: 5.0
+Zvuk: Vybracie telefonu(sounds/nizke/phone_vibration_250_Hz_rms 1.wav), Dlzka: 3.6120417, Cas zaciatku prehratia: 19:49:31, Hlasitost: 5.0
+  Klik: 19:49:33
+Zvuk: Pauza (4sekundy)(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 19:49:35, Hlasitost: 5.0
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz_rms 1.wav), Dlzka: 6.3235626, Cas zaciatku prehratia: 19:49:40, Hlasitost: 5.0
+  Klik: 19:49:42
+______________________________________________________________________________
+MENO: Zora
+PRIEZVISKO: Marcinová
+VEK: 22
+ZACIATOK TESTU - DEN: 22-04-2024
+ZACIATOK TESTU - CAS: 19:17:04
+VYSLEDKY:
+Zvuk: Spievanie vtaka(sounds/vysoke/bird-whistling-single-robin__7_3_kHz_rms 1.wav), Dlzka: 6.424603, Cas zaciatku prehratia: 19:17:05, Hlasitost: 5.0
+  Klik: 19:17:08
+Zvuk: Pauza (2sekundy)(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 19:17:12, Hlasitost: 5.0
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1_rms 1.wav), Dlzka: 4.906958, Cas zaciatku prehratia: 19:17:15, Hlasitost: 5.0
+Zvuk: Pauza (4sekundy)(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 19:17:21, Hlasitost: 5.0
+  Klik: 19:17:21
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz_rms 1.wav), Dlzka: 6.3235626, Cas zaciatku prehratia: 19:17:25, Hlasitost: 5.0
+  Klik: 19:17:27
+Zvuk: Pauza (1sekunda)(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 19:17:32, Hlasitost: 5.0
+Zvuk: Vietor(sounds/nizke/wind2__35-45Hz_rms 1.wav), Dlzka: 6.22725, Cas zaciatku prehratia: 19:17:34, Hlasitost: 5.0
+  Klik: 19:17:36
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 19:17:41, Hlasitost: 5.0
+Zvuk: Pokladnica(sounds/stredne/Cash_Register_2_rms 1.wav), Dlzka: 5.6458125, Cas zaciatku prehratia: 19:17:46, Hlasitost: 5.0
+  Klik: 19:17:47
+  Klik: 19:17:50
+  Klik: 19:17:51
+Zvuk: Pauza (3sekundy)(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 19:17:53, Hlasitost: 5.0
+Zvuk: Zutie zuvacky(sounds/vysoke/Chewing gum 5kHz-6,5 kHz_rms 1.wav), Dlzka: 9.184, Cas zaciatku prehratia: 19:17:56, Hlasitost: 5.0
+  Klik: 19:17:58
+Zvuk: Pauza (4sekundy)(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 19:18:06, Hlasitost: 5.0
+Zvuk: Zvuk cikad(sounds/vysoke/Crickets_chirping. 8-8_rms 1.wav), Dlzka: 8.926063, Cas zaciatku prehratia: 19:18:10, Hlasitost: 5.0
+  Klik: 19:18:12
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 19:18:20, Hlasitost: 5.0
+Zvuk: Slon(sounds/stredne/elephant_550Hz_rms 1.wav), Dlzka: 5.6158957, Cas zaciatku prehratia: 19:18:25, Hlasitost: 5.0
+  Klik: 19:18:28
+  Klik: 19:18:31
+Zvuk: Pauza (2sekundy)(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 19:18:32, Hlasitost: 5.0
+Zvuk: Vybracie telefonu(sounds/nizke/phone_vibration_250_Hz_rms 1.wav), Dlzka: 3.6120417, Cas zaciatku prehratia: 19:18:34, Hlasitost: 5.0
+  Klik: 19:18:36
+Zvuk: Pauza (1sekunda)(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 19:18:39, Hlasitost: 10.0
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1_rms 1.wav), Dlzka: 4.906958, Cas zaciatku prehratia: 19:18:40, Hlasitost: 10.0
+  Klik: 19:18:44
+______________________________________________________________________________
+MENO: Z
+PRIEZVISKO: M
+VEK: 22
+ZACIATOK TESTU - DEN: 22-04-2024
+ZACIATOK TESTU - CAS: 19:39:54
+VYSLEDKY:
+Zvuk: Vietor(sounds/nizke/wind2__35-45Hz_rms 1.wav), Dlzka: 6.22725, Cas zaciatku prehratia: 19:39:54, Hlasitost: 5.0
+  Klik: 19:39:58
+_______________________________________

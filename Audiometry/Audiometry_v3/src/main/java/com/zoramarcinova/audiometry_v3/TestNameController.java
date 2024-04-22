@@ -32,7 +32,7 @@ public class TestNameController {
     }
 
     public void startTest(javafx.event.ActionEvent actionEvent) throws IOException, UnsupportedAudioFileException, LineUnavailableException {
-        if (nameTextField.getText() != null && surnameTextField.getText() != null && ageTextField.getText() != null && isInteger(ageTextField.getText())){
+        if (nameTextField.getText().length() != 0 && surnameTextField.getText().length() != 0 && ageTextField.getText() != null && isInteger(ageTextField.getText())){
 //            float[] levels = {20, 30, 50};
 //            test = new Test(1,5, levels);
 

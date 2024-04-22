@@ -1,0 +1,38 @@
+MENO;PRIEZVISKO;VEK;ZACIATOK TESTOVANIA - DEN;ZACIATOK TESTOVANIA - CAS;ZACIATOK PREHRATIA NAHRAVKY;CAS PRVEHO ROZPOZNANIA;NAHRAVKA;SUBOR;POSLEDNA HLASITOST PREHRAVANIA;REAKCIA;POCET REAKCII;TYP
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:17;19:48:18;Zvuk cikad;Crickets_chirping. 8-8_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:26;-;Pauza (2sekundy);pause2.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:28;19:48:30;Jedenie;Sloppy_Eating 1_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:34;-;Pauza (1sekunda);pause1.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:35;19:48:36;Spievanie vtaka;bird-whistling-single-robin__7_3_kHz_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:42;-;Pauza (5sekund);pause5.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:48;19:48:49;Slon;elephant_550Hz_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:54;-;Pauza (5sekund);pause5.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:48:59;19:49:01;Pokladnica;Cash_Register_2_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:05;-;Pauza (1sekunda);pause1.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:07;19:49:08;Zutie zuvacky;Chewing gum 5kHz-6,5 kHz_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:17;-;Pauza (3sekundy);pause3.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:20;19:49:23;Vietor;wind2__35-45Hz_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:27;-;Pauza (4sekundy);pause4.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:31;19:49:33;Vybracie telefonu;phone_vibration_250_Hz_rms 1.wav;5.0;ano;1;zvuk
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:35;-;Pauza (4sekundy);pause4.wav;5.0;nie;0;pauza
+Zora Mária;Marcinová;22;08-04-2024;19:48:16;19:49:40;19:49:42;Hrom;Thunder_Rumble  80Hz_rms 1.wav;5.0;ano;1;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:05;19:17:08;Spievanie vtaka;bird-whistling-single-robin__7_3_kHz_rms 1.wav;5.0;ano;1;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:12;-;Pauza (2sekundy);pause2.wav;5.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:15;-;Jedenie;Sloppy_Eating 1_rms 1.wav;5.0;nie;0;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:21;19:17:21;Pauza (4sekundy);pause4.wav;5.0;ano;1;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:25;19:17:27;Hrom;Thunder_Rumble  80Hz_rms 1.wav;5.0;ano;1;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:32;-;Pauza (1sekunda);pause1.wav;5.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:34;19:17:36;Vietor;wind2__35-45Hz_rms 1.wav;5.0;ano;1;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:41;-;Pauza (5sekund);pause5.wav;5.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:46;19:17:47;Pokladnica;Cash_Register_2_rms 1.wav;5.0;ano;3;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:53;-;Pauza (3sekundy);pause3.wav;5.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:17:56;19:17:58;Zutie zuvacky;Chewing gum 5kHz-6,5 kHz_rms 1.wav;5.0;ano;1;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:06;-;Pauza (4sekundy);pause4.wav;5.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:10;19:18:12;Zvuk cikad;Crickets_chirping. 8-8_rms 1.wav;5.0;ano;1;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:20;-;Pauza (5sekund);pause5.wav;5.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:25;19:18:28;Slon;elephant_550Hz_rms 1.wav;5.0;ano;2;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:32;-;Pauza (2sekundy);pause2.wav;5.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:34;19:18:36;Vybracie telefonu;phone_vibration_250_Hz_rms 1.wav;5.0;ano;1;zvuk
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:39;-;Pauza (1sekunda);pause1.wav;10.0;nie;0;pauza
+Zora;Marcinová;22;22-04-2024;19:17:04;19:18:40;19:18:44;Jedenie;Sloppy_Eating 1_rms 1.wav;10.0;ano;1;zvuk
+Z;M;22;22-04-2024;19:39:54;19:39:54;19:39:58;Vietor;wind2__35-45Hz_rms 1.wav;5.0;ano;1;zvuk
