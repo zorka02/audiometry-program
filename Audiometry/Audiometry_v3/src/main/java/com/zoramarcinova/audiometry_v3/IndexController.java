@@ -41,7 +41,7 @@ public class IndexController implements Initializable {
     }
 
     public void startTest(javafx.event.ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("test-name.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(AudiometryApp.class.getResource("test-name-age.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 670, 500);
         TestNameController testNameController = fxmlLoader.getController();
 

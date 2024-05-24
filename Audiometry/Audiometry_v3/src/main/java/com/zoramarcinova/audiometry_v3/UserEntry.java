@@ -3,7 +3,7 @@ package com.zoramarcinova.audiometry_v3;
 import java.util.ArrayList;
 import java.util.List;
 
-public class User {
+public class UserEntry {
     private String name;
     private String surname;
 
@@ -15,7 +15,7 @@ public class User {
     private Playlist playlist;
 
 
-    public User() {
+    public UserEntry() {
 
     }
 

@@ -1,11 +1,9 @@
 package com.zoramarcinova.audiometry_v3;
 
 import javafx.application.Platform;
-import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
-import javafx.scene.control.Button;
 import javafx.stage.Stage;
 
 import javax.sound.sampled.LineUnavailableException;
@@ -14,7 +12,6 @@ import java.io.File;
 import java.io.IOException;
 import java.nio.channels.FileChannel;
 import java.nio.channels.FileLock;
-import java.nio.channels.OverlappingFileLockException;
 import java.nio.file.FileSystemException;
 import java.nio.file.StandardOpenOption;
 
@@ -105,7 +102,7 @@ public class Instructions2Controller {
 
 
             try {
-                test.writeResults();
+                test.recordResults();
             } catch (IOException e) {
                 throw new RuntimeException(e);
             }
