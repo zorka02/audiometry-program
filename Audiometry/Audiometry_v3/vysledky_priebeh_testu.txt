@@ -79,4 +79,84 @@ ZACIATOK TESTU - CAS: 19:39:54
 VYSLEDKY:
 Zvuk: Vietor(sounds/nizke/wind2__35-45Hz_rms 1.wav), Dlzka: 6.22725, Cas zaciatku prehratia: 19:39:54, Hlasitost: 5.0
   Klik: 19:39:58
+______________________________________________________________________________
+MENO: z
+PRIEZVISKO: m
+VEK: 21
+ZACIATOK TESTU - DEN: 24-05-2024
+ZACIATOK TESTU - CAS: 16:47:32
+VYSLEDKY:
+Zvuk: Zutie zuvacky(sounds/vysoke/Chewing gum 5kHz-6,5 kHz_rms 1.wav), Dlzka: 9.184, Cas zaciatku prehratia: 16:47:33, Hlasitost: 5.0
+  Klik: 16:47:35
+  Klik: 16:47:36
+  Klik: 16:47:37
+  Klik: 16:47:41
+Zvuk: Pauza (2sekundy)(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:47:43, Hlasitost: 5.0
+  Klik: 16:47:43
+Zvuk: Vietor(sounds/nizke/wind2__35-45Hz_rms 1.wav), Dlzka: 6.22725, Cas zaciatku prehratia: 16:47:45, Hlasitost: 5.0
+  Klik: 16:47:48
+  Klik: 16:47:50
+Zvuk: Pauza (2sekundy)(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:47:52, Hlasitost: 5.0
+  Klik: 16:47:54
+Zvuk: Spievanie vtaka(sounds/vysoke/bird-whistling-single-robin__7_3_kHz_rms 1.wav), Dlzka: 6.424603, Cas zaciatku prehratia: 16:47:55, Hlasitost: 5.0
+  Klik: 16:47:56
+  Klik: 16:47:57
+  Klik: 16:47:58
+  Klik: 16:47:59
+  Klik: 16:48:02
+Zvuk: Pauza (4sekundy)(pauses/pause4.wav), Dlzka: 4.0, Cas zaciatku prehratia: 16:48:02, Hlasitost: 5.0
+  Klik: 16:48:05
+  Klik: 16:48:06
+Zvuk: Slon(sounds/stredne/elephant_550Hz_rms 1.wav), Dlzka: 5.6158957, Cas zaciatku prehratia: 16:48:07, Hlasitost: 5.0
+  Klik: 16:48:07
+  Klik: 16:48:09
+  Klik: 16:48:13
+Zvuk: Pauza (1sekunda)(pauses/pause1.wav), Dlzka: 1.0, Cas zaciatku prehratia: 16:48:13, Hlasitost: 5.0
+  Klik: 16:48:14
+Zvuk: Pokladnica(sounds/stredne/Cash_Register_2_rms 1.wav), Dlzka: 5.6458125, Cas zaciatku prehratia: 16:48:15, Hlasitost: 5.0
+  Klik: 16:48:16
+  Klik: 16:48:18
+  Klik: 16:48:19
+  Klik: 16:48:20
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 16:48:21, Hlasitost: 5.0
+  Klik: 16:48:21
+  Klik: 16:48:22
+  Klik: 16:48:23
+  Klik: 16:48:24
+  Klik: 16:48:25
+  Klik: 16:48:26
+Zvuk: Vybracie telefonu(sounds/nizke/phone_vibration_250_Hz_rms 1.wav), Dlzka: 3.6120417, Cas zaciatku prehratia: 16:48:27, Hlasitost: 5.0
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 16:48:31, Hlasitost: 5.0
+Zvuk: Zvuk cikad(sounds/vysoke/Crickets_chirping. 8-8_rms 1.wav), Dlzka: 8.926063, Cas zaciatku prehratia: 16:48:36, Hlasitost: 5.0
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 16:48:46, Hlasitost: 5.0
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1_rms 1.wav), Dlzka: 4.906958, Cas zaciatku prehratia: 16:48:52, Hlasitost: 5.0
+Zvuk: Pauza (2sekundy)(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:48:57, Hlasitost: 5.0
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz_rms 1.wav), Dlzka: 6.3235626, Cas zaciatku prehratia: 16:49:00, Hlasitost: 5.0
+Zvuk: Pauza (3sekundy)(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 16:49:07, Hlasitost: 10.0
+Zvuk: Zvuk cikad(sounds/vysoke/Crickets_chirping. 8-8_rms 1.wav), Dlzka: 8.926063, Cas zaciatku prehratia: 16:49:11, Hlasitost: 10.0
+  Klik: 16:49:19
+Zvuk: Pauza (5sekund)(pauses/pause5.wav), Dlzka: 5.0, Cas zaciatku prehratia: 16:49:20, Hlasitost: 10.0
+Zvuk: Hrom(sounds/nizke/Thunder_Rumble  80Hz_rms 1.wav), Dlzka: 6.3235626, Cas zaciatku prehratia: 16:49:26, Hlasitost: 10.0
+  Klik: 16:49:26
+  Klik: 16:49:27
+  Klik: 16:49:28
+  Klik: 16:49:29
+  Klik: 16:49:30
+  Klik: 16:49:30
+  Klik: 16:49:31
+  Klik: 16:49:32
+  Klik: 16:49:32
+Zvuk: Pauza (2sekundy)(pauses/pause2.wav), Dlzka: 2.0, Cas zaciatku prehratia: 16:49:33, Hlasitost: 10.0
+  Klik: 16:49:33
+  Klik: 16:49:34
+  Klik: 16:49:34
+  Klik: 16:49:35
+Zvuk: Jedenie(sounds/stredne/Sloppy_Eating 1_rms 1.wav), Dlzka: 4.906958, Cas zaciatku prehratia: 16:49:35, Hlasitost: 10.0
+  Klik: 16:49:36
+  Klik: 16:49:36
+  Klik: 16:49:37
+  Klik: 16:49:38
+Zvuk: Pauza (3sekundy)(pauses/pause3.wav), Dlzka: 3.0, Cas zaciatku prehratia: 16:49:41, Hlasitost: 10.0
+Zvuk: Vybracie telefonu(sounds/nizke/phone_vibration_250_Hz_rms 1.wav), Dlzka: 3.6120417, Cas zaciatku prehratia: 16:49:44, Hlasitost: 10.0
+  Klik: 16:49:46
 _______________________________________
